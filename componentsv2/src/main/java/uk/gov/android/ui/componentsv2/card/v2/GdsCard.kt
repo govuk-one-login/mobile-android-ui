@@ -121,6 +121,7 @@ fun GdsCard(
 ) {
     val source = interactionSource ?: remember { MutableInteractionSource() }
     val isFocused by source.collectIsFocusedAsState()
+    val parentRippleConfiguration = LocalRippleConfiguration.current
 
     CompositionLocalProvider(
         LocalRippleConfiguration provides
@@ -135,8 +136,13 @@ fun GdsCard(
             elevation = elevation,
             border = if (isFocused) focusedBorder else border,
             interactionSource = source,
-            content = content,
-        )
+        ) {
+            CompositionLocalProvider(
+                LocalRippleConfiguration provides parentRippleConfiguration,
+            ) {
+                content()
+            }
+        }
     }
 }
 

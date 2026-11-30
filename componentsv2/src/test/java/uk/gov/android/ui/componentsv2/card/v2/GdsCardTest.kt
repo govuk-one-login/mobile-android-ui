@@ -1,13 +1,18 @@
 package uk.gov.android.ui.componentsv2.card.v2
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.interaction.FocusInteraction
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.LocalRippleConfiguration
+import androidx.compose.material3.RippleConfiguration
 import androidx.compose.material3.Text
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -30,6 +35,7 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Rule
 import org.junit.Test
@@ -263,6 +269,37 @@ class GdsCardTest {
 
         composeTestRule.onNodeWithTag(CARD_TAG).assertIsNotEnabled()
         composeTestRule.onAllNodesWithText(CONTENT).assertCountEquals(2)
+    }
+
+    @OptIn(ExperimentalMaterial3Api::class)
+    @Test
+    fun `clickable card does not change the ripple of its content`() {
+        val parentRipple = RippleConfiguration(color = Color.Magenta)
+        val interactionSource = MutableInteractionSource()
+        var contentRipple: RippleConfiguration? = null
+        composeTestRule.setContent {
+            GdsTheme {
+                CompositionLocalProvider(LocalRippleConfiguration provides parentRipple) {
+                    GdsCard(
+                        onClick = {},
+                        rippleConfiguration = RippleConfiguration(color = Color.Red),
+                        focusedRippleConfiguration = RippleConfiguration(color = Color.Blue),
+                        interactionSource = interactionSource,
+                    ) {
+                        contentRipple = LocalRippleConfiguration.current
+                    }
+                }
+            }
+        }
+
+        assertEquals(parentRipple, contentRipple)
+
+        composeTestRule.runOnIdle {
+            runBlocking { interactionSource.emit(FocusInteraction.Focus()) }
+        }
+        composeTestRule.waitForIdle()
+
+        assertEquals(parentRipple, contentRipple)
     }
 
     @Test

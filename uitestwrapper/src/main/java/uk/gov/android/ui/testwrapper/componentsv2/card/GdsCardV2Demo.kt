@@ -121,6 +121,42 @@ fun GdsCardV2Demo(modifier: Modifier = Modifier) {
                         ),
                 )
             }
+
+            CardWithButtons()
+        }
+    }
+}
+
+/**
+ * Body text with a primary and a secondary outlined button. The card is not clickable, so each
+ * button is its own focus target for TalkBack and keyboard users.
+ */
+@Composable
+private fun CardWithButtons() {
+    GdsCard {
+        CardText(
+            title = "With buttons",
+            body = "Body text with a primary and a secondary outlined button. The card is not " +
+                "clickable, so each button can be focused on its own.",
+        )
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(start = spacingDouble, end = spacingDouble, bottom = spacingDouble),
+            verticalArrangement = Arrangement.spacedBy(spacingSingle),
+        ) {
+            GdsButton(
+                text = "Primary button",
+                buttonType = ButtonTypeV2.Primary(),
+                onClick = {},
+                modifier = Modifier.fillMaxWidth(),
+            )
+            GdsButton(
+                text = "Secondary outlined button",
+                buttonType = ButtonTypeV2.SecondaryOutlined(),
+                onClick = {},
+                modifier = Modifier.fillMaxWidth(),
+            )
         }
     }
 }

@@ -25,6 +25,7 @@ dependencies {
     implementation(libs.kotlinx.collections.immutable)
     implementation(project(":theme"))
 
+    androidTestImplementation(projects.accessibilityTesting)
     androidTestImplementation(libs.androidx.test.rules)
     androidTestImplementation(libs.mockito.android)
 
