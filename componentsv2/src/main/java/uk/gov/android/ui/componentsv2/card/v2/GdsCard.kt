@@ -122,47 +122,6 @@ fun GdsCard(
     val source = interactionSource ?: remember { MutableInteractionSource() }
     val isFocused by source.collectIsFocusedAsState()
 
-    GdsCardWithFocusState(
-        isFocused = isFocused,
-        onClick = onClick,
-        modifier = modifier,
-        enabled = enabled,
-        shape = shape,
-        colors = colors,
-        elevation = elevation,
-        border = border,
-        focusedColors = focusedColors,
-        focusedBorder = focusedBorder,
-        rippleConfiguration = rippleConfiguration,
-        focusedRippleConfiguration = focusedRippleConfiguration,
-        interactionSource = source,
-        content = content,
-    )
-}
-
-/**
- * Applies the focused or unfocused styling to a clickable card. Split out of the public overload
- * so that the [isFocused] state can be set directly, e.g. in screenshot tests.
- */
-@OptIn(ExperimentalMaterial3Api::class)
-@Composable
-@Suppress("LongParameterList")
-internal fun GdsCardWithFocusState(
-    isFocused: Boolean,
-    onClick: () -> Unit,
-    modifier: Modifier,
-    enabled: Boolean,
-    shape: Shape,
-    colors: CardColors,
-    elevation: CardElevation,
-    border: BorderStroke?,
-    focusedColors: CardColors,
-    focusedBorder: BorderStroke?,
-    rippleConfiguration: RippleConfiguration,
-    focusedRippleConfiguration: RippleConfiguration,
-    interactionSource: MutableInteractionSource,
-    content: @Composable ColumnScope.() -> Unit,
-) {
     CompositionLocalProvider(
         LocalRippleConfiguration provides
             if (isFocused) focusedRippleConfiguration else rippleConfiguration,
@@ -175,7 +134,7 @@ internal fun GdsCardWithFocusState(
             colors = if (isFocused) focusedColors else colors,
             elevation = elevation,
             border = if (isFocused) focusedBorder else border,
-            interactionSource = interactionSource,
+            interactionSource = source,
             content = content,
         )
     }

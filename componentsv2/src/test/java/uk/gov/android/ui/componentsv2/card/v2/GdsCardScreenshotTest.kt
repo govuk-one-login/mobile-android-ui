@@ -3,6 +3,7 @@ package uk.gov.android.ui.componentsv2.card.v2
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.interaction.FocusInteraction
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -17,6 +18,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -270,34 +272,37 @@ internal class GdsCardScreenshotTest(private val parameters: Pair<CardPreview, N
     /**
      * A clickable card with custom colours overriding the GDS defaults, to show the card is
      * configurable. When [focused] the custom focused colours and border are shown.
+     *
+     * Focus is emitted through the interaction source after the card is composed. An interaction
+     * source does not replay, so emitting before the card starts collecting would be dropped.
      */
     @Composable
     private fun CustomColorsCard(focused: Boolean) {
-        GdsCardWithFocusState(
-            isFocused = focused,
+        val interactionSource = remember { MutableInteractionSource() }
+        GdsCard(
             onClick = {},
             modifier = Modifier.padding(spacingDouble),
-            enabled = true,
-            shape = GdsCardDefaults.shape,
             colors = GdsCardDefaults.colors(
                 containerColor = CUSTOM_CONTAINER,
                 contentColor = Color.White,
             ),
-            elevation = GdsCardDefaults.elevation(),
             border = GdsCardDefaults.border(color = CUSTOM_BORDER),
             focusedColors = GdsCardDefaults.focusedColors(
                 containerColor = CUSTOM_FOCUSED_CONTAINER,
                 contentColor = Color.White,
             ),
             focusedBorder = BorderStroke(CUSTOM_FOCUSED_BORDER_WIDTH, CUSTOM_FOCUSED_BORDER),
-            rippleConfiguration = GdsCardDefaults.rippleConfiguration(),
-            focusedRippleConfiguration = GdsCardDefaults.focusedRippleConfiguration(),
-            interactionSource = remember { MutableInteractionSource() },
+            interactionSource = interactionSource,
         ) {
             Column(modifier = Modifier.padding(smallPadding)) {
                 Text(text = CAPTION_TEXT, style = Typography.bodySmall)
                 Text(text = TITLE_TEXT, style = Typography.headlineMedium)
                 Text(text = BODY_TEXT, style = Typography.bodyLarge)
+            }
+        }
+        if (focused) {
+            LaunchedEffect(interactionSource) {
+                interactionSource.emit(FocusInteraction.Focus())
             }
         }
     }
