@@ -167,7 +167,8 @@ class CustomColorsScheme(
     val destructiveNativeButtonText: Color = Color.Unspecified,
     val destructiveNativeButtonTextHighlighted: Color = Color.Unspecified,
     val secondaryOutlinedBackground: Color = Color.Unspecified,
-    val cardBorder: Color = Color.Unspecified,
+    val borderQrScanner: Color = Color.Unspecified,
+    val borderCard: Color = Color.Unspecified,
 )
 
 @SuppressLint("CompositionLocalNaming")
@@ -233,7 +234,8 @@ object GdsThemeDefaults {
         destructiveNativeButtonTextHighlighted: Color =
             Buttons.destructiveNativeButtonTextHighlighted.toMappedColors(),
         secondaryOutlinedBackground: Color = Buttons.secondaryOutlined.toMappedColors(),
-        cardBorder: Color = Borders.card.toMappedColors(),
+        borderQrScanner: Color = Borders.qrScanner.toMappedColors(),
+        borderCard: Color = Borders.card.toMappedColors(),
     ): CustomColorsScheme = CustomColorsScheme(
         cardBackground = cardBackground,
         listBackground = listBackground,
@@ -283,7 +285,8 @@ object GdsThemeDefaults {
         destructiveNativeButtonText = destructiveNativeButtonText,
         destructiveNativeButtonTextHighlighted = destructiveNativeButtonTextHighlighted,
         secondaryOutlinedBackground = secondaryOutlinedBackground,
-        cardBorder = cardBorder,
+        borderQrScanner = borderQrScanner,
+        borderCard = borderCard,
     )
 }
 
@@ -301,7 +304,7 @@ private fun customColors(): CustomColorsScheme = GdsThemeDefaults.extendedColorS
 internal const val SWATCH_SIZE = 200
 internal const val PALETTE_PADDING = 20
 internal const val PALETTE_WIDTH_V2 = (SWATCH_SIZE * 7) + (PALETTE_PADDING * 2)
-internal const val PALETTE_HEIGHT_V2 = 2000
+internal const val PALETTE_HEIGHT_V2 = 1700
 
 @ExcludeFromJacocoGeneratedReport
 @Preview(
@@ -592,12 +595,8 @@ fun ThemeV2CustomPreview() {
 
         val bordersCustomColors = with(GdsLocalColorScheme.current) {
             listOf(
-                SwatchColor(cardBorder, "Borders - Card"),
-                SwatchColor(
-                    Borders.qrScanner.toMappedColors(),
-                    "Borders - QR Scanner",
-                    Color.Black,
-                ),
+                SwatchColor(borderQrScanner, "Border - QR Scanner"),
+                SwatchColor(borderCard, "Border - Card"),
             )
         }
 

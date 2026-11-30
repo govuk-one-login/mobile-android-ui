@@ -124,7 +124,7 @@ class GdsCardDefaultsTest {
         composeTestRule.setContent {
             GdsTheme {
                 actual = GdsCardDefaults.border()
-                expectedColor = GdsLocalColorScheme.current.cardBorder
+                expectedColor = GdsLocalColorScheme.current.borderCard
             }
         }
 

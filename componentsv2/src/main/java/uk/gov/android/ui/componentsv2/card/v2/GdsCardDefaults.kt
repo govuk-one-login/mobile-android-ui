@@ -115,6 +115,6 @@ object GdsCardDefaults {
     @Composable
     fun border(
         width: Dp = cardBorderWidth,
-        color: Color = GdsLocalColorScheme.current.cardBorder,
+        color: Color = GdsLocalColorScheme.current.borderCard,
     ): BorderStroke = BorderStroke(width, color)
 }
