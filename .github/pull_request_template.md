@@ -17,7 +17,8 @@
 
 - [ ] Check against acceptance criteria
 - [ ] Self-review code
-- [ ] Successfully run changes on a testing device
+- [ ] Add samples to the test wrapper app
+- [ ] Test the changes manually
 - [ ] Add unit tests
 - [ ] Add screenshot tests
 - [ ] Add accessibility tests
