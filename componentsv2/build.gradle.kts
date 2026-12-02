@@ -25,11 +25,13 @@ dependencies {
     implementation(libs.kotlinx.collections.immutable)
     implementation(project(":theme"))
 
+    androidTestImplementation(projects.accessibilityTesting)
     androidTestImplementation(libs.androidx.test.rules)
     androidTestImplementation(libs.mockito.android)
 
     testFixturesApi(libs.androidx.ui.test.android)
     testFixturesApi(libs.android.tools.layoutlib.api)
+    testFixturesImplementation(libs.core.ktx)
     testFixturesImplementation(libs.kotlin.stdlib)
     testFixturesImplementation(libs.androidx.ui.test.junit4.android)
 
