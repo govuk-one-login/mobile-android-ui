@@ -38,11 +38,9 @@ import androidx.compose.ui.unit.dp
 import kotlinx.collections.immutable.persistentListOf
 import uk.gov.android.ui.componentsv2.R
 import uk.gov.android.ui.componentsv2.images.Image
-import uk.gov.android.ui.theme.m3.Dividers
 import uk.gov.android.ui.theme.m3.GdsLocalColorScheme
 import uk.gov.android.ui.theme.m3.GdsTheme
 import uk.gov.android.ui.theme.m3.Typography
-import uk.gov.android.ui.theme.m3.toMappedColors
 import uk.gov.android.ui.theme.smallPadding
 import uk.gov.android.ui.theme.xsmallPadding
 
@@ -203,7 +201,7 @@ fun Row(
         if (showDivider) {
             HorizontalDivider(
                 thickness = 1.dp,
-                color = Dividers.row.toMappedColors(),
+                color = GdsTheme.colorScheme.dividerRow,
             )
         }
     }

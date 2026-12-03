@@ -8,8 +8,7 @@ import com.android.resources.NightMode
 import org.junit.runner.RunWith
 import org.junit.runners.Parameterized
 import uk.gov.android.ui.componentsv2.BaseScreenshotTest
-import uk.gov.android.ui.theme.m3.Backgrounds
-import uk.gov.android.ui.theme.m3.toMappedColors
+import uk.gov.android.ui.theme.m3.GdsTheme
 
 @RunWith(Parameterized::class)
 internal class GdsWarningScreenshotTest(private val parameters: Pair<String, NightMode>) :
@@ -19,7 +18,7 @@ internal class GdsWarningScreenshotTest(private val parameters: Pair<String, Nig
         val parameters = parameters.first
         Column(
             modifier = Modifier
-                .background(color = Backgrounds.screen.toMappedColors()),
+                .background(color = GdsTheme.colorSchemeM3.background),
         ) {
             GdsWarningText(
                 text = parameters,

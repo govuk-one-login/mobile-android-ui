@@ -213,7 +213,7 @@ object GdsButtonDefaults {
     @Composable
     fun defaultSecondaryDestructiveColors() = ButtonDefaults.buttonColors(
         containerColor = Color.Transparent,
-        contentColor = GdsLocalColorScheme.current.destructiveNativeButtonText,
+        contentColor = colorScheme.onErrorContainer,
         disabledContainerColor = GdsLocalColorScheme.current.disabledButton,
         disabledContentColor = GdsLocalColorScheme.current.disabledButtonContent,
     )

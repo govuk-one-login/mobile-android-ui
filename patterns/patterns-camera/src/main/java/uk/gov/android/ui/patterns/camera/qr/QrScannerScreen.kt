@@ -30,10 +30,7 @@ import uk.gov.android.ui.componentsv2.camera.state.camera.CameraHolder
 import uk.gov.android.ui.componentsv2.permission.PermissionLogic
 import uk.gov.android.ui.patterns.camera.R
 import uk.gov.android.ui.patterns.camera.qr.ModifierExtensions.qrScannerOverlay
-import uk.gov.android.ui.theme.m3.Backgrounds
-import uk.gov.android.ui.theme.m3.Borders
-import uk.gov.android.ui.theme.m3.Text
-import uk.gov.android.ui.theme.m3.toMappedColors
+import uk.gov.android.ui.theme.m3.GdsTheme
 import uk.gov.android.ui.theme.mediumPadding
 import uk.gov.android.ui.theme.smallPadding
 
@@ -74,14 +71,14 @@ fun QrScannerScreen(
     ),
     analysisUseCase: ImageAnalysis? = null,
     imageCaptureUseCase: ImageCapture? = null,
-    backgroundTint: Color = Backgrounds.qrScanner.toMappedColors(),
-    borderColor: Color = Borders.qrScanner.toMappedColors(),
-    backgroundTextColor: Color = Backgrounds.qrScannerPrompt.toMappedColors(),
+    backgroundTint: Color = GdsTheme.colorScheme.qrScannerBackground,
+    borderColor: Color = GdsTheme.colorScheme.borderQrScanner,
+    backgroundTextColor: Color = GdsTheme.colorScheme.qrScannerPromptBackground,
     instructionContent: @Composable () -> Unit = {
         QrOverlayText(
             instructionText = instructionsText,
             instructionTextContentDesc = instructionTextContentDesc,
-            textColor = Text.qrScanner.toMappedColors(),
+            textColor = GdsTheme.colorScheme.qrScannerText,
             textBackground = backgroundTextColor,
             modifier = Modifier
                 .fillMaxSize()

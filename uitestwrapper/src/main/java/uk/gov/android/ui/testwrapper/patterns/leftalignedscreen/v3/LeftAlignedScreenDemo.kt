@@ -6,6 +6,7 @@ import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.TopAppBarScrollBehavior
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -31,9 +32,8 @@ import uk.gov.android.ui.patterns.leftalignedscreen.v3.LeftAlignedScreenBody
 import uk.gov.android.ui.patterns.leftalignedscreen.v3.LeftAlignedScreenButton
 import uk.gov.android.ui.patterns.leftalignedscreen.v3.LeftAlignedScreenTopAppBar
 import uk.gov.android.ui.patterns.leftalignedscreen.v3.MainContentParameters.Companion.GenerateDefault
-import uk.gov.android.ui.theme.m3.Backgrounds
 import uk.gov.android.ui.theme.m3.ExtraTypography
-import uk.gov.android.ui.theme.m3.toMappedColors
+import uk.gov.android.ui.theme.m3.GdsTheme
 import uk.gov.android.ui.theme.spacingTriple
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -49,9 +49,9 @@ fun LeftAlignedScreenFixedDemo() {
         secondaryButton = secondaryButtonSlot,
         bottomContentBehaviour = BottomContentBehaviour.Fixed,
         bottomContentConfig = BottomContentConfig(
-            backgroundColor = Backgrounds.card.toMappedColors(),
+            backgroundColor = GdsTheme.colorScheme.cardBackground,
         ),
-        backgroundColor = Backgrounds.screen.toMappedColors(),
+        backgroundColor = GdsTheme.colorSchemeM3.surface,
     )
 }
 
@@ -68,9 +68,9 @@ fun LeftAlignedScreenAdaptiveDemo() {
         secondaryButton = secondaryButtonSlot,
         bottomContentBehaviour = BottomContentBehaviour.Adaptive,
         bottomContentConfig = BottomContentConfig(
-            backgroundColor = Backgrounds.card.toMappedColors(),
+            backgroundColor = GdsTheme.colorScheme.cardBackground,
         ),
-        backgroundColor = Backgrounds.screen.toMappedColors(),
+        backgroundColor = MaterialTheme.colorScheme.surface,
     )
 }
 
@@ -100,10 +100,10 @@ fun LeftAlignedScreenAdaptiveWithDefaultsDemo() {
             title = "Security",
             onNavigationClick = { /* Handle back navigation */ },
         ),
-        backgroundColor = Backgrounds.screen.toMappedColors(),
+        backgroundColor = GdsTheme.colorSchemeM3.surface,
         bottomContentBehaviour = BottomContentBehaviour.Adaptive,
         bottomContentConfig = BottomContentConfig(
-            backgroundColor = Backgrounds.card.toMappedColors(),
+            backgroundColor = GdsTheme.colorScheme.cardBackground,
         ),
     )
 }

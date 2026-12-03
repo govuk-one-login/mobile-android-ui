@@ -14,6 +14,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.tooling.preview.Preview
+import kotlin.math.roundToInt
+import uk.gov.android.ui.theme.color.BaseColors
 import uk.gov.android.ui.theme.ext.fallbackTo
 import uk.gov.android.ui.theme.ext.isDark
 import uk.gov.android.ui.theme.ext.toHexString
@@ -23,7 +25,10 @@ import uk.gov.android.ui.theme.swatchSize
 
 internal const val LABEL_TEST_TAG = "Label"
 internal const val HEX_TEST_TAG = "ColorHex"
+internal const val ALPHA_TEST_TAG = "ColorAlpha"
 internal const val ASPECT_RATIO = 1.6f
+private const val OPAQUE_ALPHA = 1f
+private const val PERCENT = 100
 
 @Composable
 fun Swatch(modifier: Modifier = Modifier, data: SwatchColor) {
@@ -49,13 +54,23 @@ fun Swatch(modifier: Modifier = Modifier, data: SwatchColor) {
                 text = backgroundColor.toHexString(),
                 color = textColor,
             )
+            if (backgroundColor.alpha < OPAQUE_ALPHA) {
+                Text(
+                    modifier = Modifier.testTag(ALPHA_TEST_TAG),
+                    text = "${(backgroundColor.alpha * PERCENT).roundToInt()}% opacity",
+                    color = textColor,
+                )
+            }
         }
     }
 }
 
 @Composable
-private fun Color.textColor() =
+private fun Color.textColor() = if (this == BaseColors.Undefined) {
+    Color.White
+} else {
     MaterialTheme.colorScheme.contentColorFor(this).fallbackTo(toBlackOrWhite())
+}
 
 private fun Color.toBlackOrWhite() = if (isDark()) Color.White else Color.Black
 

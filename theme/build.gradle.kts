@@ -26,6 +26,7 @@ dependencies {
     testImplementation(libs.junit.jupiter)
     testRuntimeOnly(libs.junit.vintage)
     testImplementation(platform(libs.junit.bom))
+    testImplementation(kotlin("reflect"))
 }
 
 mavenPublishingConfig {

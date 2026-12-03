@@ -33,9 +33,7 @@ import uk.gov.android.ui.componentsv2.supportingtext.GdsSupportingText
 import uk.gov.android.ui.componentsv2.topappbar.GdsTopAppBar
 import uk.gov.android.ui.componentsv2.topappbar.GdsTopAppBarDefaults
 import uk.gov.android.ui.patterns.leftalignedscreen.v3.MainContentParameters.Companion.GenerateDefault
-import uk.gov.android.ui.theme.m3.Backgrounds
 import uk.gov.android.ui.theme.m3.GdsTheme
-import uk.gov.android.ui.theme.m3.toMappedColors
 import uk.gov.android.ui.theme.meta.ExcludeFromJacocoGeneratedReport
 import uk.gov.android.ui.theme.spacingDouble
 import uk.gov.android.ui.theme.spacingSingle
@@ -327,7 +325,7 @@ private fun PreviewLeftAlignedScreen(
     bottomContentBehaviour: BottomContentBehaviour,
     mainContentConfig: MainContentConfig = MainContentConfig(),
     bottomContentConfig: BottomContentConfig = BottomContentConfig(
-        backgroundColor = Backgrounds.card.toMappedColors(),
+        backgroundColor = GdsTheme.colorScheme.cardBackground,
     ),
 ) {
     GdsTheme {
@@ -381,7 +379,7 @@ private fun PreviewLeftAlignedScreen(
             mainContentConfig = mainContentConfig,
             bottomContentConfig = bottomContentConfig,
             bottomContentBehaviour = bottomContentBehaviour,
-            backgroundColor = Backgrounds.screen.toMappedColors(),
+            backgroundColor = GdsTheme.colorSchemeM3.surface,
         )
     }
 }
@@ -399,7 +397,7 @@ internal fun PreviewLeftAlignedScreenCustomVerticalPadding(
         mainContentConfig = MainContentConfig(verticalPadding = 12.dp),
         bottomContentConfig = BottomContentConfig(
             verticalPadding = verticalPadding,
-            backgroundColor = Backgrounds.card.toMappedColors(),
+            backgroundColor = GdsTheme.colorScheme.cardBackground,
         ),
     )
 }
