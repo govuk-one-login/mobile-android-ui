@@ -185,7 +185,8 @@ class CustomColorsScheme(
     val menuItem: Color = Color.Unspecified,
     val menuItemHighlighted: Color = Color.Unspecified,
     @Deprecated(
-        message = "Use onErrorContainer instead",
+        message = "Use onErrorContainer instead. " +
+            "To be removed on 4th February 2026 (DCMAW-25271)",
         replaceWith = ReplaceWith(
             "MaterialTheme.colorScheme.onErrorContainer",
         ),
@@ -220,7 +221,8 @@ object GdsThemeDefaults {
     }
 
     @Deprecated(
-        message = "Use extendedLightColorScheme() and extendedDarkColorScheme() (TICKET TBC)",
+        message = "Use extendedLightColorScheme() and extendedDarkColorScheme(). " +
+            "To be removed on 4th February 2026 (DCMAW-25271)",
     )
     @Suppress("LongParameterList")
     @Composable

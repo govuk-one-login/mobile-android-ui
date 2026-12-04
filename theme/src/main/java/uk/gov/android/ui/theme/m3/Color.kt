@@ -1,25 +1,26 @@
 package uk.gov.android.ui.theme.m3
 
 import androidx.compose.foundation.isSystemInDarkTheme
-import androidx.compose.material3.SwitchColors
-import androidx.compose.material3.SwitchDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
 @Deprecated(
-    message = "Please access theme colours via GdsTheme.colorScheme",
+    message = "Please access theme colours via GdsTheme.colorScheme. " +
+        "To be removed on 4th February 2026 (DCMAW-25271)",
     replaceWith = ReplaceWith("GdsTheme.colorScheme"),
 )
 val adminButton = Color(0xFF4C2C92)
 
 @Deprecated(
-    message = "Please access theme colours via GdsTheme.colorScheme",
+    message = "Please access theme colours via GdsTheme.colorScheme. " +
+        "To be removed on 4th February 2026 (DCMAW-25271)",
     replaceWith = ReplaceWith("GdsTheme.colorScheme"),
 )
 val scrim = ColorPair(Color(0x4D000000))
 
 @Deprecated(
-    message = "Please access theme colours via GdsTheme.colorScheme",
+    message = "Please access theme colours via GdsTheme.colorScheme. " +
+        "To be removed on 4th February 2026 (DCMAW-25271)",
     replaceWith = ReplaceWith("GdsTheme.colorScheme"),
 )
 object Backgrounds {
@@ -38,7 +39,8 @@ object Backgrounds {
 }
 
 @Deprecated(
-    message = "Please access theme colours via GdsTheme.colorScheme",
+    message = "Please access theme colours via GdsTheme.colorScheme. " +
+        "To be removed on 4th February 2026 (DCMAW-25271)",
     replaceWith = ReplaceWith("GdsTheme.colorScheme"),
 )
 object Buttons {
@@ -66,7 +68,8 @@ object Buttons {
 }
 
 @Deprecated(
-    message = "Please access theme colours via GdsTheme.colorScheme",
+    message = "Please access theme colours via GdsTheme.colorScheme. " +
+        "To be removed on 4th February 2026 (DCMAW-25271)",
     replaceWith = ReplaceWith("GdsTheme.colorScheme"),
 )
 object Dividers {
@@ -76,7 +79,8 @@ object Dividers {
 }
 
 @Deprecated(
-    message = "Please access theme colours via GdsTheme.colorScheme",
+    message = "Please access theme colours via GdsTheme.colorScheme. " +
+        "To be removed on 4th February 2026 (DCMAW-25271)",
     replaceWith = ReplaceWith("GdsTheme.colorScheme"),
 )
 object Icons {
@@ -89,7 +93,8 @@ object Icons {
 }
 
 @Deprecated(
-    message = "Please access theme colours via GdsTheme.colorScheme",
+    message = "Please access theme colours via GdsTheme.colorScheme. " +
+        "To be removed on 4th February 2026 (DCMAW-25271)",
     replaceWith = ReplaceWith("GdsTheme.colorScheme"),
 )
 object Links {
@@ -97,7 +102,8 @@ object Links {
 }
 
 @Deprecated(
-    message = "Please access theme colours via GdsTheme.colorScheme",
+    message = "Please access theme colours via GdsTheme.colorScheme. " +
+        "To be removed on 4th February 2026 (DCMAW-25271)",
     replaceWith = ReplaceWith("GdsTheme.colorScheme"),
 )
 object Text {
@@ -108,7 +114,8 @@ object Text {
 }
 
 @Deprecated(
-    message = "Please access theme colours via GdsTheme.colorScheme",
+    message = "Please access theme colours via GdsTheme.colorScheme. " +
+        "To be removed on 4th February 2026 (DCMAW-25271)",
     replaceWith = ReplaceWith("GdsTheme.colorScheme"),
 )
 object NavigationElements {
@@ -119,7 +126,8 @@ object NavigationElements {
 }
 
 @Deprecated(
-    message = "Please access theme colours via GdsTheme.colorScheme",
+    message = "Please access theme colours via GdsTheme.colorScheme. " +
+        "To be removed on 4th February 2026 (DCMAW-25271)",
     replaceWith = ReplaceWith("GdsTheme.colorScheme"),
 )
 object Radios {
@@ -128,7 +136,8 @@ object Radios {
 }
 
 @Deprecated(
-    message = "Please access theme colours via GdsTheme.colorScheme",
+    message = "Please access theme colours via GdsTheme.colorScheme. " +
+        "To be removed on 4th February 2026 (DCMAW-25271)",
     replaceWith = ReplaceWith("GdsTheme.colorScheme"),
 )
 object Switch {
@@ -139,7 +148,8 @@ object Switch {
 }
 
 @Deprecated(
-    message = "Please access theme colours via GdsTheme.colorScheme",
+    message = "Please access theme colours via GdsTheme.colorScheme. " +
+        "To be removed on 4th February 2026 (DCMAW-25271)",
     replaceWith = ReplaceWith("GdsTheme.colorScheme"),
 )
 object Menu {
@@ -148,7 +158,8 @@ object Menu {
 }
 
 @Deprecated(
-    message = "Please access theme colours via GdsTheme.colorScheme",
+    message = "Please access theme colours via GdsTheme.colorScheme. " +
+        "To be removed on 4th February 2026 (DCMAW-25271)",
     replaceWith = ReplaceWith("GdsTheme.colorScheme"),
 )
 object Borders {
