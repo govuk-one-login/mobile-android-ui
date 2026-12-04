@@ -6,7 +6,6 @@ import org.junit.runner.RunWith
 import org.junit.runners.Parameterized
 import uk.gov.android.ui.componentsv2.BaseScreenshotTest
 import uk.gov.android.ui.theme.m3.GdsTheme
-import uk.gov.android.ui.theme.m3.toMappedColors
 
 @RunWith(Parameterized::class)
 internal class GdsHeadingScreenshotTest(
@@ -21,7 +20,7 @@ internal class GdsHeadingScreenshotTest(
                 style = parameters.style,
                 textFontWeight = parameters.fontWeight,
                 textAlign = parameters.textAlign,
-                textColour = parameters.textColour.colors.toMappedColors(),
+                textColour = parameters.textColour.toColor(),
             )
         }
     }

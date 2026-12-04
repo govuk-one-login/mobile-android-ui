@@ -30,9 +30,7 @@ import uk.gov.android.ui.componentsv2.button.GdsButton
 import uk.gov.android.ui.componentsv2.heading.GdsHeading
 import uk.gov.android.ui.componentsv2.heading.GdsHeadingAlignment
 import uk.gov.android.ui.componentsv2.heading.GdsHeadingStyle
-import uk.gov.android.ui.theme.m3.Backgrounds
 import uk.gov.android.ui.theme.m3.GdsTheme
-import uk.gov.android.ui.theme.m3.toMappedColors
 import uk.gov.android.ui.theme.mediumPadding
 import uk.gov.android.ui.theme.meta.ExcludeFromJacocoGeneratedReport
 import uk.gov.android.ui.theme.smallPadding
@@ -62,7 +60,7 @@ fun GdsDialogue(
                 shape = RectangleShape,
                 colors =
                     CardDefaults.cardColors(
-                        containerColor = Backgrounds.dialogue.toMappedColors(),
+                        containerColor = GdsTheme.colorScheme.dialogBackground,
                     ),
             ) {
                 Column(modifier = Modifier.fillMaxWidth()) {
@@ -79,7 +77,7 @@ fun GdsDialogue(
                                         top = mediumPadding,
                                     )
                                     .background(
-                                        color = Backgrounds.dialogue.toMappedColors(),
+                                        color = GdsTheme.colorScheme.dialogBackground,
                                     ),
                         )
                     }

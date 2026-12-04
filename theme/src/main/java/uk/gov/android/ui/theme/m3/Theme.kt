@@ -17,6 +17,7 @@ import androidx.compose.material3.Typography
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.Immutable
+import androidx.compose.runtime.ReadOnlyComposable
 import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Modifier
@@ -27,6 +28,8 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.core.view.WindowCompat
+import uk.gov.android.ui.theme.color.extendedDarkColorScheme
+import uk.gov.android.ui.theme.color.extendedLightColorScheme
 import uk.gov.android.ui.theme.meta.ExcludeFromJacocoGeneratedReport
 import uk.gov.android.ui.theme.swatch.Swatch
 import uk.gov.android.ui.theme.swatch.SwatchColor
@@ -52,7 +55,7 @@ import uk.gov.android.ui.theme.swatch.SwatchColor
 @Composable
 fun GdsTheme(
     colorScheme: ColorScheme = GdsThemeDefaults.colorScheme(),
-    extendedColorScheme: CustomColorsScheme = GdsThemeDefaults.extendedColorScheme(),
+    extendedColorScheme: CustomColorsScheme = GdsThemeDefaults.defaultExtendedColorScheme(),
     shapes: Shapes = Shapes,
     typography: Typography = Typography,
     enableActivityEdgeToEdge: Boolean = true,
@@ -90,6 +93,23 @@ fun GdsTheme(
     }
 }
 
+object GdsTheme {
+    /**
+     * The extended GDS colour scheme. For the Material 3 colours, use [colorSchemeM3] or
+     * [MaterialTheme.colorScheme].
+     */
+    val colorScheme: CustomColorsScheme
+        @Composable @ReadOnlyComposable
+        get() = GdsLocalColorScheme.current
+
+    /**
+     * The current Material 3 colour scheme. Equivalent to [MaterialTheme.colorScheme].
+     */
+    val colorSchemeM3: ColorScheme
+        @Composable @ReadOnlyComposable
+        get() = MaterialTheme.colorScheme
+}
+
 @Deprecated(
     message = "Use GdsTheme with colorScheme and extendedColorScheme parameters. " +
         "To be removed on 16th November 2026 (DCMAW-23507)",
@@ -104,7 +124,7 @@ fun GdsTheme(
     content: @Composable () -> Unit,
 ) = GdsTheme(
     colorScheme = if (darkTheme) DarkColorPaletteV2 else LightColorPaletteV2,
-    extendedColorScheme = GdsThemeDefaults.extendedColorScheme(),
+    extendedColorScheme = if (darkTheme) extendedDarkColorScheme() else extendedLightColorScheme(),
     shapes = shapes,
     typography = typography,
     enableActivityEdgeToEdge = enableActivityEdgeToEdge,
@@ -164,11 +184,22 @@ class CustomColorsScheme(
     val linkDefault: Color = Color.Unspecified,
     val menuItem: Color = Color.Unspecified,
     val menuItemHighlighted: Color = Color.Unspecified,
+    @Deprecated(
+        message = "Use onErrorContainer instead. " +
+            "To be removed on 4th February 2026 (DCMAW-25271)",
+        replaceWith = ReplaceWith(
+            "MaterialTheme.colorScheme.onErrorContainer",
+        ),
+    )
     val destructiveNativeButtonText: Color = Color.Unspecified,
     val destructiveNativeButtonTextHighlighted: Color = Color.Unspecified,
     val secondaryOutlinedBackground: Color = Color.Unspecified,
     val borderQrScanner: Color = Color.Unspecified,
     val borderCard: Color = Color.Unspecified,
+    val qrScannerBackground: Color = Color.Unspecified,
+    val qrScannerPromptBackground: Color = Color.Unspecified,
+    val qrScannerText: Color = Color.Unspecified,
+    val dividerRow: Color = Color.Unspecified,
 )
 
 @SuppressLint("CompositionLocalNaming")
@@ -182,6 +213,17 @@ object GdsThemeDefaults {
         LightColorPaletteV2
     }
 
+    @Composable
+    internal fun defaultExtendedColorScheme() = if (isSystemInDarkTheme()) {
+        extendedDarkColorScheme()
+    } else {
+        extendedLightColorScheme()
+    }
+
+    @Deprecated(
+        message = "Use extendedLightColorScheme() and extendedDarkColorScheme(). " +
+            "To be removed on 4th February 2026 (DCMAW-25271)",
+    )
     @Suppress("LongParameterList")
     @Composable
     fun extendedColorScheme(
@@ -319,7 +361,7 @@ internal const val PALETTE_HEIGHT_V2 = 1700
 )
 @Composable
 @Suppress("LongMethod")
-fun ThemeV2Material3Preview() {
+internal fun ThemeV2Material3Preview() {
     GdsTheme {
         with(MaterialTheme.colorScheme) {
             // Used existing mappings
@@ -495,7 +537,7 @@ fun ThemeV2Material3Preview() {
 )
 @Composable
 @Suppress("LongMethod", "CyclomaticComplexMethod")
-fun ThemeV2CustomPreview() {
+internal fun ThemeV2CustomPreview() {
     GdsTheme {
         // Custom colors
         val backgroundCustomColors = with(GdsLocalColorScheme.current) {

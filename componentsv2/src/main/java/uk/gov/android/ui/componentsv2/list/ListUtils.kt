@@ -37,8 +37,7 @@ import kotlinx.collections.immutable.persistentMapOf
 import uk.gov.android.ui.componentsv2.R
 import uk.gov.android.ui.componentsv2.images.GdsIcon
 import uk.gov.android.ui.theme.m3.ExtraTypography
-import uk.gov.android.ui.theme.m3.Links
-import uk.gov.android.ui.theme.m3.toMappedColors
+import uk.gov.android.ui.theme.m3.GdsTheme
 import uk.gov.android.ui.theme.xsmallPadding
 
 enum class TitleType {
@@ -109,7 +108,7 @@ fun ListItem.createDisplayText(
                     GdsIcon(
                         image = ImageVector.vectorResource(this.icon),
                         contentDescription = null,
-                        color = Links.default.toMappedColors(),
+                        color = GdsTheme.colorScheme.linkDefault,
                         backgroundColor = MaterialTheme.colorScheme.background,
                         modifier = Modifier
                             .padding(start = xsmallPadding)
@@ -184,7 +183,7 @@ fun Spanned.toAnnotatedString(
                 val clickable = LinkAnnotation.Clickable(
                     "URL",
                     styles = TextLinkStyles(
-                        style = SpanStyle(color = Links.default.toMappedColors()),
+                        style = SpanStyle(color = GdsTheme.colorScheme.linkDefault),
                     ),
                     linkInteractionListener = { linkTapListener(url) },
                 )

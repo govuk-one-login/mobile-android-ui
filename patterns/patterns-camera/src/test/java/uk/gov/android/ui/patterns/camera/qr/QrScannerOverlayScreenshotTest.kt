@@ -14,10 +14,7 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.junit.runners.Parameterized
 import uk.gov.android.ui.patterns.camera.qr.ModifierExtensions.qrScannerOverlay
-import uk.gov.android.ui.theme.m3.Backgrounds
-import uk.gov.android.ui.theme.m3.Borders
 import uk.gov.android.ui.theme.m3.GdsTheme
-import uk.gov.android.ui.theme.m3.toMappedColors
 
 @RunWith(Parameterized::class)
 class QrScannerOverlayScreenshotTest(private val nightMode: NightMode) {
@@ -37,8 +34,8 @@ class QrScannerOverlayScreenshotTest(private val nightMode: NightMode) {
                     modifier = Modifier
                         .fillMaxSize()
                         .qrScannerOverlay(
-                            overlayTint = Backgrounds.qrScanner.toMappedColors(),
-                            qrBorderColor = Borders.qrScanner.toMappedColors(),
+                            overlayTint = GdsTheme.colorScheme.qrScannerBackground,
+                            qrBorderColor = GdsTheme.colorScheme.borderQrScanner,
                             density = LocalDensity.current,
                         ),
                 )

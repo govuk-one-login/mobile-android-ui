@@ -17,20 +17,17 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import kotlinx.coroutines.CoroutineScope
 import uk.gov.android.ui.componentsv2.camera.CameraContentViewModel
 import uk.gov.android.ui.patterns.camera.R
-import uk.gov.android.ui.theme.m3.Backgrounds
-import uk.gov.android.ui.theme.m3.Borders
-import uk.gov.android.ui.theme.m3.Text
-import uk.gov.android.ui.theme.m3.toMappedColors
+import uk.gov.android.ui.theme.m3.GdsTheme
 
 @Composable
 fun QrScannerViewModelScreen(
     viewModel: CameraContentViewModel,
     modifier: Modifier = Modifier,
     coroutineScope: CoroutineScope = rememberCoroutineScope(),
-    backgroundTint: Color = Backgrounds.qrScanner.toMappedColors(),
-    borderColor: Color = Borders.qrScanner.toMappedColors(),
-    textColor: Color = Text.qrScanner.toMappedColors(),
-    backgroundTextColor: Color = Backgrounds.qrScannerPrompt.toMappedColors(),
+    backgroundTint: Color = GdsTheme.colorScheme.qrScannerBackground,
+    borderColor: Color = GdsTheme.colorScheme.borderQrScanner,
+    textColor: Color = GdsTheme.colorScheme.qrScannerText,
+    backgroundTextColor: Color = GdsTheme.colorScheme.qrScannerPromptBackground,
     instructionContent: @Composable () -> Unit = {
         QrOverlayText(
             instructionText = stringResource(R.string.qr_scan_screen_title),
