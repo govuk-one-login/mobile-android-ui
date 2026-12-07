@@ -12,18 +12,14 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
-import androidx.compose.ui.text.font.Font
-import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.tooling.preview.PreviewLightDark
 import androidx.compose.ui.tooling.preview.PreviewParameterProvider
-import uk.gov.android.ui.theme.R
 import uk.gov.android.ui.theme.m3.ColorPair
 import uk.gov.android.ui.theme.m3.ExtraTypography
 import uk.gov.android.ui.theme.m3.GdsTheme
-import uk.gov.android.ui.theme.m3.Text
 import uk.gov.android.ui.theme.m3.Typography
 import uk.gov.android.ui.theme.m3.toMappedColors
 import uk.gov.android.ui.theme.meta.ExcludeFromJacocoGeneratedReport
@@ -100,9 +96,16 @@ fun GdsHeading(
     )
 }
 
-internal sealed class GdsHeadingColour(val colors: ColorPair) {
-    data object Default : GdsHeadingColour(Text.primary)
-    data class Custom(val customColorPair: ColorPair) : GdsHeadingColour(customColorPair)
+internal enum class GdsHeadingColour {
+    Default,
+    Custom,
+    ;
+
+    @Composable
+    fun toColor(): Color = when (this) {
+        Default -> GdsTheme.colorSchemeM3.onBackground
+        Custom -> ColorPair(Color.Green, Color.Red).toMappedColors()
+    }
 }
 
 internal data class HeadingParameters(
@@ -135,9 +138,7 @@ internal class HeadingParameterPreviewProvider : PreviewParameterProvider<Headin
         HeadingParameters(
             text = "Title1 - Custom Color",
             style = GdsHeadingStyle.Title1,
-            textColour = GdsHeadingColour.Custom(
-                customColorPair = ColorPair(Color.Green, Color.Red),
-            ),
+            textColour = GdsHeadingColour.Custom,
         ),
         HeadingParameters("Long Large Title - Lorem ipsum dolor sit amet, consectetur adipiscin"),
         HeadingParameters(
@@ -165,7 +166,7 @@ internal fun PreviewTitle() {
                     style = it.style,
                     textFontWeight = it.fontWeight,
                     textAlign = it.textAlign,
-                    textColour = it.textColour.colors.toMappedColors(),
+                    textColour = it.textColour.toColor(),
                 )
             }
         }
