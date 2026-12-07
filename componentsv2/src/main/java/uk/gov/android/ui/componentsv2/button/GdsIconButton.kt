@@ -206,4 +206,4 @@ internal fun GdsIconButtonPreview(
     }
 }
 
-private const val RIPPLE_ALPHA = 0.5f
+private const val RIPPLE_ALPHA = 0.1f

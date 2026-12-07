@@ -154,7 +154,7 @@ object GdsButtonDefaults {
         .padding(horizontal = smallPadding)
         .padding(top = smallPadding)
 
-    private const val RIPPLE_ALPHA = 0.5f
+    private const val RIPPLE_ALPHA = 0.1f
     private val rippleAlpha = RippleAlpha(
         draggedAlpha = RippleDefaults.RippleAlpha.draggedAlpha,
         focusedAlpha = RippleDefaults.RippleAlpha.focusedAlpha,
