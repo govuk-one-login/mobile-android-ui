@@ -16,9 +16,7 @@ package uk.gov.android.ui.theme.color
 internal object LightTokens {
     object Backgrounds {
         val ActionNeededCard = BaseColors.White
-
-        // TODO: Confirm Green or Grey
-        val ActionNeededCardHeader = BaseColors.Grey9
+        val ActionNeededCardHeader = BaseColors.Green9
 
         /**
          * No token is defined here because this colour already exists in M3 as Background / Surface.
@@ -58,8 +56,6 @@ internal object LightTokens {
         val SecondaryTextAndSymbol = BaseColors.Undefined
         val SecondaryTextAndSymbolHighlighted = BaseColors.Green8
         val Disabled = BaseColors.Grey3
-
-        // TODO: Confirm Charcoal 1 or Charcoal 2
         val DisabledTextAndSymbol = BaseColors.Charcoal1
 
         /**
@@ -171,9 +167,7 @@ internal object LightTokens {
 internal object DarkTokens {
     object Backgrounds {
         val ActionNeededCard = BaseColors.Charcoal1
-
-        // TODO: Confirm Green or Grey
-        val ActionNeededCardHeader = BaseColors.Grey9
+        val ActionNeededCardHeader = BaseColors.Green9
 
         /**
          * No token is defined here because this colour already exists in M3 as Background / Surface.
@@ -213,8 +207,6 @@ internal object DarkTokens {
         val SecondaryTextAndSymbol = BaseColors.Undefined
         val SecondaryTextAndSymbolHighlighted = BaseColors.Green6
         val Disabled = BaseColors.Grey3
-
-        // TODO: Confirm Charcoal 1 or Charcoal 2
         val DisabledTextAndSymbol = BaseColors.Charcoal1
 
         /**
