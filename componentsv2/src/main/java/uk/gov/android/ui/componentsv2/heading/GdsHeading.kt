@@ -51,6 +51,19 @@ enum class GdsHeadingAlignment {
  * @param textColour The color of the text. Defaults to the theme's `onBackground`.
  * @param textFontWeight Font weight override for the heading text (optional).
  */
+@Deprecated(
+    message = "Use uk.gov.android.ui.componentsv2.heading.v2.GdsHeading, which takes GdsText and " +
+        "GdsContentDescription instead of raw Strings.",
+    replaceWith = ReplaceWith(
+        "GdsHeading(GdsText.verbatim(text), modifier, " +
+            "customContentDescription?.let(GdsContentDescription::verbatim), " +
+            "style, textAlign, textColour, textFontWeight)",
+        "uk.gov.android.ui.componentsv2.heading.v2.GdsHeading",
+        "uk.gov.android.ui.componentsv2.model.GdsText",
+        "uk.gov.android.ui.componentsv2.model.GdsContentDescription",
+    ),
+    level = DeprecationLevel.WARNING,
+)
 @Composable
 fun GdsHeading(
     text: String,
@@ -153,6 +166,7 @@ internal class HeadingParameterPreviewProvider : PreviewParameterProvider<Headin
 @PreviewLightDark
 @Preview(showBackground = true)
 @Composable
+@Suppress("DEPRECATION")
 internal fun PreviewTitle() {
     val parameters = HeadingParameterPreviewProvider().values.toList()
     GdsTheme {
