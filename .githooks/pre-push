@@ -6,6 +6,7 @@ git lfs pre-push "$@"
   detekt \
   ktlintCheck \
   lint \
+  :konsist-test:test \
   testDebugUnitTest \
   verifyPaparazziDebug \
   vale \

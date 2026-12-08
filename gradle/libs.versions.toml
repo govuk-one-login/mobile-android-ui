@@ -19,6 +19,7 @@ espresso = "3.6.1" # https://developer.android.com/jetpack/androidx/releases/tes
 google-mlkit-barcode = "17.3.0" # https://developers.google.com/ml-kit/release-notes
 junit = "4.13.2" # https://github.com/junit-team/junit4/releases
 junit-bom = "6.1.2"
+konsist = "0.18.1" # https://github.com/LemonAppDev/konsist/releases
 kotlin = "2.4.21" # https://kotlinlang.org/docs/releases.html#release-details
 kotlinx-collections-immutable="0.5.2"
 kotlinx-serialization-json = "1.11.0" # https://github.com/Kotlin/kotlinx.serialization/releases
@@ -71,6 +72,7 @@ androidx-test-orchestrator = { module = "androidx.test:orchestrator", version.re
 androidx-test-rules = { module = "androidx.test:rules", version.ref = "androidx-test-rules" }
 androidx-ui-test-android = { group = "androidx.compose.ui", name = "ui-test-android", version.ref = "ui-test-android" }
 androidx-ui-test-junit4-android = { group = "androidx.compose.ui", name = "ui-test-junit4-android", version.ref = "ui-test-android" }
+com-lemonappdev-konsist = { module = "com.lemonappdev:konsist", version.ref = "konsist" }
 robolectric = { module = "org.robolectric:robolectric", version.ref = "robolectric" }
 
 android-tools-layoutlib-api = { module = "com.android.tools.layoutlib:layoutlib-api", version.ref = "android-tools-layoutlib-api" }

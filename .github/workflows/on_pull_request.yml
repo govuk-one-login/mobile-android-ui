@@ -50,6 +50,11 @@ jobs:
           -Pgpr.token=${{ secrets.GITHUB_TOKEN }}
         shell: bash
 
+      - name: Konsist tests
+        shell: bash
+        run: |
+          ./gradlew :konsist-test:test
+
       - name: Run gradle testing suite
         uses: ./mobile-android-pipelines/actions/run-testing-suite
 
