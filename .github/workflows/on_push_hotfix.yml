@@ -27,6 +27,11 @@ jobs:
           submodules: 'true'
           fetch-depth: 0
 
+      - name: Konsist tests
+        shell: bash
+        run: |
+          ./gradlew :konsist-test:test
+
       - name: Run hotfix merge checks
         uses: ./mobile-android-pipelines/actions/hotfix-merge
         with:

@@ -21,6 +21,7 @@ listOf(
     ":accessibility-testing",
     ":componentsv2",
     ":componentsv2:componentsv2-camera",
+    ":konsist-test",
     ":patterns",
     ":patterns:patterns-camera",
     ":theme",

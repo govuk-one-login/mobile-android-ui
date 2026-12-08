@@ -17,6 +17,7 @@ cat app/gradle.properties \
   detekt \
   ktlintCheck \
   lintDebug \
+  :konsist-test:test \
   testDebugUnitTest \
   verifyPaparazziDebug \
   vale \
