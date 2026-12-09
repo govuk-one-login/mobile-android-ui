@@ -40,6 +40,9 @@ jobs:
       - name: Lint script files
         uses: ./mobile-android-pipelines/actions/lint
 
+      - name: Validate binary compatibility
+        uses: ./mobile-android-pipelines/actions/validate-binary-compatibility
+
       - name: Screenshot test
         run: |
           ./gradlew patterns:verifyPaparazziDebug \
