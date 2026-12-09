@@ -1,0 +1,864 @@
+public abstract class uk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent {
+	public static final field $stable I
+}
+
+public final class uk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent$BulletList : uk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent {
+	public static final field $stable I
+	public fun <init> (Luk/gov/android/ui/componentsv2/list/ListTitle;Lkotlinx/collections/immutable/ImmutableList;)V
+	public synthetic fun <init> (Luk/gov/android/ui/componentsv2/list/ListTitle;Lkotlinx/collections/immutable/ImmutableList;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Luk/gov/android/ui/componentsv2/list/ListTitle;
+	public final fun component2 ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun copy (Luk/gov/android/ui/componentsv2/list/ListTitle;Lkotlinx/collections/immutable/ImmutableList;)Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent$BulletList;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent$BulletList;Luk/gov/android/ui/componentsv2/list/ListTitle;Lkotlinx/collections/immutable/ImmutableList;ILjava/lang/Object;)Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent$BulletList;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getItems ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun getTitle ()Luk/gov/android/ui/componentsv2/list/ListTitle;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent$Button : uk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZ)V
+	public synthetic fun <init> (Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Lkotlin/jvm/functions/Function0;
+	public final fun component3 ()Z
+	public final fun component4 ()Z
+	public final fun copy (Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZ)Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent$Button;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent$Button;Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZILjava/lang/Object;)Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent$Button;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getLeftAligned ()Z
+	public final fun getOnClick ()Lkotlin/jvm/functions/Function0;
+	public final fun getShowIcon ()Z
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent$NumberedList : uk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent {
+	public static final field $stable I
+	public fun <init> (Luk/gov/android/ui/componentsv2/list/ListTitle;Lkotlinx/collections/immutable/ImmutableList;)V
+	public synthetic fun <init> (Luk/gov/android/ui/componentsv2/list/ListTitle;Lkotlinx/collections/immutable/ImmutableList;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Luk/gov/android/ui/componentsv2/list/ListTitle;
+	public final fun component2 ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun copy (Luk/gov/android/ui/componentsv2/list/ListTitle;Lkotlinx/collections/immutable/ImmutableList;)Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent$NumberedList;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent$NumberedList;Luk/gov/android/ui/componentsv2/list/ListTitle;Lkotlinx/collections/immutable/ImmutableList;ILjava/lang/Object;)Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent$NumberedList;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getItems ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun getTitle ()Luk/gov/android/ui/componentsv2/list/ListTitle;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent$Text : uk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Z)V
+	public synthetic fun <init> (Ljava/lang/String;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Z
+	public final fun copy (Ljava/lang/String;Z)Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent$Text;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent$Text;Ljava/lang/String;ZILjava/lang/Object;)Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenBodyContent$Text;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBodyText ()Ljava/lang/String;
+	public final fun getUseBoldStyle ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenButton {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZ)V
+	public synthetic fun <init> (Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Lkotlin/jvm/functions/Function0;
+	public final fun component3 ()Z
+	public final fun component4 ()Z
+	public final fun copy (Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZ)Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenButton;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenButton;Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZILjava/lang/Object;)Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenButton;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEnabled ()Z
+	public final fun getOnClick ()Lkotlin/jvm/functions/Function0;
+	public final fun getShowIcon ()Z
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenDefaults {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenDefaults;
+	public final fun getHorizontalPadding-D9Ej5fM ()F
+	public final fun getNoPadding-D9Ej5fM ()F
+	public final fun getVerticalPadding-D9Ej5fM ()F
+}
+
+public final class uk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenImage {
+	public static final field $stable I
+	public fun <init> (ILjava/lang/String;)V
+	public final fun component1 ()I
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (ILjava/lang/String;)Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenImage;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenImage;ILjava/lang/String;ILjava/lang/Object;)Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenImage;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getImage ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenKt {
+	public static final fun CentreAlignedScreen (Ljava/lang/String;Landroidx/compose/ui/Modifier;Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenImage;Lkotlinx/collections/immutable/ImmutableList;Ljava/lang/String;Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenButton;Luk/gov/android/ui/patterns/centrealignedscreen/CentreAlignedScreenButton;Landroidx/compose/runtime/Composer;II)V
+	public static final fun CentreAlignedScreen (Lkotlin/jvm/functions/Function3;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function4;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class uk/gov/android/ui/patterns/dialog/ComposableSingletons$FullScreenDialogueKt {
+	public static final field INSTANCE Luk/gov/android/ui/patterns/dialog/ComposableSingletons$FullScreenDialogueKt;
+	public fun <init> ()V
+	public final fun getLambda$-1923472823$patterns ()Lkotlin/jvm/functions/Function3;
+	public final fun getLambda$-998251917$patterns ()Lkotlin/jvm/functions/Function2;
+	public final fun getLambda$2016212523$patterns ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class uk/gov/android/ui/patterns/dialog/FullScreenDialogueKt {
+	public static final fun FullScreenDialogue (Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun FullScreenDialogue (Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function3;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun FullScreenDialogue (Lkotlin/jvm/functions/Function3;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class uk/gov/android/ui/patterns/edgetoedgescreen/EdgeToEdgeWrapperScreenKt {
+	public static final fun EdgeToEdgeWrapperScreen (Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class uk/gov/android/ui/patterns/errorscreen/v2/ComposableSingletons$ErrorScreenKt {
+	public static final field INSTANCE Luk/gov/android/ui/patterns/errorscreen/v2/ComposableSingletons$ErrorScreenKt;
+	public fun <init> ()V
+	public final fun getLambda$-1058743127$patterns ()Lkotlin/jvm/functions/Function2;
+}
+
+public abstract class uk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent {
+	public static final field $stable I
+}
+
+public final class uk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent$BulletList : uk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent {
+	public static final field $stable I
+	public fun <init> (Luk/gov/android/ui/componentsv2/list/ListTitle;Lkotlinx/collections/immutable/ImmutableList;)V
+	public synthetic fun <init> (Luk/gov/android/ui/componentsv2/list/ListTitle;Lkotlinx/collections/immutable/ImmutableList;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Luk/gov/android/ui/componentsv2/list/ListTitle;
+	public final fun component2 ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun copy (Luk/gov/android/ui/componentsv2/list/ListTitle;Lkotlinx/collections/immutable/ImmutableList;)Luk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent$BulletList;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent$BulletList;Luk/gov/android/ui/componentsv2/list/ListTitle;Lkotlinx/collections/immutable/ImmutableList;ILjava/lang/Object;)Luk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent$BulletList;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getItems ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun getTitle ()Luk/gov/android/ui/componentsv2/list/ListTitle;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent$Button : uk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZZ)V
+	public synthetic fun <init> (Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Lkotlin/jvm/functions/Function0;
+	public final fun component3 ()Z
+	public final fun component4 ()Z
+	public final fun component5 ()Z
+	public final fun copy (Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZZ)Luk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent$Button;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent$Button;Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZZILjava/lang/Object;)Luk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent$Button;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEnabled ()Z
+	public final fun getLeftAligned ()Z
+	public final fun getOnClick ()Lkotlin/jvm/functions/Function0;
+	public final fun getShowIcon ()Z
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent$NumberedList : uk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent {
+	public static final field $stable I
+	public fun <init> (Luk/gov/android/ui/componentsv2/list/ListTitle;Lkotlinx/collections/immutable/ImmutableList;)V
+	public synthetic fun <init> (Luk/gov/android/ui/componentsv2/list/ListTitle;Lkotlinx/collections/immutable/ImmutableList;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Luk/gov/android/ui/componentsv2/list/ListTitle;
+	public final fun component2 ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun copy (Luk/gov/android/ui/componentsv2/list/ListTitle;Lkotlinx/collections/immutable/ImmutableList;)Luk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent$NumberedList;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent$NumberedList;Luk/gov/android/ui/componentsv2/list/ListTitle;Lkotlinx/collections/immutable/ImmutableList;ILjava/lang/Object;)Luk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent$NumberedList;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getItems ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun getTitle ()Luk/gov/android/ui/componentsv2/list/ListTitle;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent$Text : uk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Z)V
+	public synthetic fun <init> (Ljava/lang/String;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Z
+	public final fun copy (Ljava/lang/String;Z)Luk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent$Text;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent$Text;Ljava/lang/String;ZILjava/lang/Object;)Luk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenBodyContent$Text;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBodyText ()Ljava/lang/String;
+	public final fun getUseBoldStyle ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenButton {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZ)V
+	public synthetic fun <init> (Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Lkotlin/jvm/functions/Function0;
+	public final fun component3 ()Z
+	public final fun component4 ()Z
+	public final fun copy (Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZ)Luk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenButton;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenButton;Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZILjava/lang/Object;)Luk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenButton;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEnabled ()Z
+	public final fun getOnClick ()Lkotlin/jvm/functions/Function0;
+	public final fun getShowIcon ()Z
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenDefaults {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenDefaults;
+	public final fun getHorizontalPadding-D9Ej5fM ()F
+	public final fun getVerticalPadding-D9Ej5fM ()F
+}
+
+public final class uk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenIcon : java/lang/Enum {
+	public static final field ErrorIcon Luk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenIcon;
+	public static final field WarningIcon Luk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenIcon;
+	public final fun getDescription ()I
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public final fun getIcon ()I
+	public static fun valueOf (Ljava/lang/String;)Luk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenIcon;
+	public static fun values ()[Luk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenIcon;
+}
+
+public final class uk/gov/android/ui/patterns/errorscreen/v2/ErrorScreenKt {
+	public static final fun ErrorScreen (Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function3;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun ErrorScreen (Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function3;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
+public abstract class uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2 {
+	public static final field $stable I
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$AnnotatedText : uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2 {
+	public static final field $stable I
+	public fun <init> (Landroidx/compose/ui/text/AnnotatedString;Landroidx/compose/ui/Modifier;)V
+	public synthetic fun <init> (Landroidx/compose/ui/text/AnnotatedString;Landroidx/compose/ui/Modifier;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Landroidx/compose/ui/text/AnnotatedString;
+	public final fun component2 ()Landroidx/compose/ui/Modifier;
+	public final fun copy (Landroidx/compose/ui/text/AnnotatedString;Landroidx/compose/ui/Modifier;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$AnnotatedText;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$AnnotatedText;Landroidx/compose/ui/text/AnnotatedString;Landroidx/compose/ui/Modifier;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$AnnotatedText;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getModifier ()Landroidx/compose/ui/Modifier;
+	public final fun getText ()Landroidx/compose/ui/text/AnnotatedString;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$BulletList : uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2 {
+	public static final field $stable I
+	public fun <init> (Lkotlinx/collections/immutable/ImmutableList;Luk/gov/android/ui/componentsv2/list/ListTitle;)V
+	public synthetic fun <init> (Lkotlinx/collections/immutable/ImmutableList;Luk/gov/android/ui/componentsv2/list/ListTitle;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun component2 ()Luk/gov/android/ui/componentsv2/list/ListTitle;
+	public final fun copy (Lkotlinx/collections/immutable/ImmutableList;Luk/gov/android/ui/componentsv2/list/ListTitle;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$BulletList;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$BulletList;Lkotlinx/collections/immutable/ImmutableList;Luk/gov/android/ui/componentsv2/list/ListTitle;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$BulletList;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getItems ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun getTitle ()Luk/gov/android/ui/componentsv2/list/ListTitle;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Divider : uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2 {
+	public static final field $stable I
+	public fun <init> ()V
+	public synthetic fun <init> (FLandroidx/compose/ui/graphics/Color;Landroidx/compose/ui/Modifier;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (FLandroidx/compose/ui/graphics/Color;Landroidx/compose/ui/Modifier;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-D9Ej5fM ()F
+	public final fun component2-QN2ZGVo ()Landroidx/compose/ui/graphics/Color;
+	public final fun component3 ()Landroidx/compose/ui/Modifier;
+	public final fun copy-ZnfW7ZA (FLandroidx/compose/ui/graphics/Color;Landroidx/compose/ui/Modifier;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Divider;
+	public static synthetic fun copy-ZnfW7ZA$default (Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Divider;FLandroidx/compose/ui/graphics/Color;Landroidx/compose/ui/Modifier;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Divider;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColor-QN2ZGVo ()Landroidx/compose/ui/graphics/Color;
+	public final fun getModifier ()Landroidx/compose/ui/Modifier;
+	public final fun getThickness-D9Ej5fM ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Image : uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2 {
+	public static final field $stable I
+	public fun <init> (ILjava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/layout/ContentScale;)V
+	public synthetic fun <init> (ILjava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/layout/ContentScale;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()I
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Landroidx/compose/ui/Modifier;
+	public final fun component4 ()Landroidx/compose/ui/layout/ContentScale;
+	public final fun copy (ILjava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/layout/ContentScale;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Image;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Image;ILjava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/layout/ContentScale;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Image;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getContentDescription ()Ljava/lang/String;
+	public final fun getContentScale ()Landroidx/compose/ui/layout/ContentScale;
+	public final fun getImage ()I
+	public final fun getModifier ()Landroidx/compose/ui/Modifier;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$NumberedList : uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2 {
+	public static final field $stable I
+	public fun <init> (Lkotlinx/collections/immutable/ImmutableList;Luk/gov/android/ui/componentsv2/list/ListTitle;)V
+	public synthetic fun <init> (Lkotlinx/collections/immutable/ImmutableList;Luk/gov/android/ui/componentsv2/list/ListTitle;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun component2 ()Luk/gov/android/ui/componentsv2/list/ListTitle;
+	public final fun copy (Lkotlinx/collections/immutable/ImmutableList;Luk/gov/android/ui/componentsv2/list/ListTitle;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$NumberedList;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$NumberedList;Lkotlinx/collections/immutable/ImmutableList;Luk/gov/android/ui/componentsv2/list/ListTitle;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$NumberedList;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getList ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun getTitle ()Luk/gov/android/ui/componentsv2/list/ListTitle;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$RowList : uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2 {
+	public static final field $stable I
+	public fun <init> (Lkotlinx/collections/immutable/ImmutableList;)V
+	public final fun component1 ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun copy (Lkotlinx/collections/immutable/ImmutableList;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$RowList;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$RowList;Lkotlinx/collections/immutable/ImmutableList;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$RowList;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getRowData ()Lkotlinx/collections/immutable/ImmutableList;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$SecondaryButton : uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2 {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZLandroidx/compose/ui/Modifier;)V
+	public synthetic fun <init> (Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZLandroidx/compose/ui/Modifier;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Lkotlin/jvm/functions/Function0;
+	public final fun component3 ()Z
+	public final fun component4 ()Z
+	public final fun component5 ()Landroidx/compose/ui/Modifier;
+	public final fun copy (Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZLandroidx/compose/ui/Modifier;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$SecondaryButton;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$SecondaryButton;Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZLandroidx/compose/ui/Modifier;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$SecondaryButton;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEnabled ()Z
+	public final fun getModifier ()Landroidx/compose/ui/Modifier;
+	public final fun getOnClick ()Lkotlin/jvm/functions/Function0;
+	public final fun getShowIcon ()Z
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Selection : uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2 {
+	public static final field $stable I
+	public fun <init> (Lkotlinx/collections/immutable/ImmutableList;Ljava/lang/Integer;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Luk/gov/android/ui/componentsv2/inputs/radio/GdsRadiosTitle;)V
+	public synthetic fun <init> (Lkotlinx/collections/immutable/ImmutableList;Ljava/lang/Integer;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Luk/gov/android/ui/componentsv2/inputs/radio/GdsRadiosTitle;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun component2 ()Ljava/lang/Integer;
+	public final fun component3 ()Lkotlin/jvm/functions/Function1;
+	public final fun component4 ()Landroidx/compose/ui/Modifier;
+	public final fun component5 ()Luk/gov/android/ui/componentsv2/inputs/radio/GdsRadiosTitle;
+	public final fun copy (Lkotlinx/collections/immutable/ImmutableList;Ljava/lang/Integer;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Luk/gov/android/ui/componentsv2/inputs/radio/GdsRadiosTitle;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Selection;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Selection;Lkotlinx/collections/immutable/ImmutableList;Ljava/lang/Integer;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Luk/gov/android/ui/componentsv2/inputs/radio/GdsRadiosTitle;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Selection;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getItems ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun getModifier ()Landroidx/compose/ui/Modifier;
+	public final fun getOnItemSelected ()Lkotlin/jvm/functions/Function1;
+	public final fun getSelectedItem ()Ljava/lang/Integer;
+	public final fun getTitle ()Luk/gov/android/ui/componentsv2/inputs/radio/GdsRadiosTitle;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Text : uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2 {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Landroidx/compose/ui/Modifier;)V
+	public synthetic fun <init> (Ljava/lang/String;Landroidx/compose/ui/Modifier;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Landroidx/compose/ui/Modifier;
+	public final fun copy (Ljava/lang/String;Landroidx/compose/ui/Modifier;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Text;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Text;Ljava/lang/String;Landroidx/compose/ui/Modifier;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Text;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getModifier ()Landroidx/compose/ui/Modifier;
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Title : uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2 {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Landroidx/compose/ui/Modifier;Luk/gov/android/ui/componentsv2/heading/GdsHeadingStyle;Luk/gov/android/ui/componentsv2/heading/GdsHeadingAlignment;)V
+	public synthetic fun <init> (Ljava/lang/String;Landroidx/compose/ui/Modifier;Luk/gov/android/ui/componentsv2/heading/GdsHeadingStyle;Luk/gov/android/ui/componentsv2/heading/GdsHeadingAlignment;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Landroidx/compose/ui/Modifier;
+	public final fun component3 ()Luk/gov/android/ui/componentsv2/heading/GdsHeadingStyle;
+	public final fun component4 ()Luk/gov/android/ui/componentsv2/heading/GdsHeadingAlignment;
+	public final fun copy (Ljava/lang/String;Landroidx/compose/ui/Modifier;Luk/gov/android/ui/componentsv2/heading/GdsHeadingStyle;Luk/gov/android/ui/componentsv2/heading/GdsHeadingAlignment;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Title;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Title;Ljava/lang/String;Landroidx/compose/ui/Modifier;Luk/gov/android/ui/componentsv2/heading/GdsHeadingStyle;Luk/gov/android/ui/componentsv2/heading/GdsHeadingAlignment;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Title;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getModifier ()Landroidx/compose/ui/Modifier;
+	public final fun getStyle ()Luk/gov/android/ui/componentsv2/heading/GdsHeadingStyle;
+	public final fun getText ()Ljava/lang/String;
+	public final fun getTextAlign ()Luk/gov/android/ui/componentsv2/heading/GdsHeadingAlignment;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Warning : uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2 {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Landroidx/compose/ui/Modifier;)V
+	public synthetic fun <init> (Ljava/lang/String;Landroidx/compose/ui/Modifier;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Landroidx/compose/ui/Modifier;
+	public final fun copy (Ljava/lang/String;Landroidx/compose/ui/Modifier;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Warning;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Warning;Ljava/lang/String;Landroidx/compose/ui/Modifier;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenBodyV2$Warning;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getModifier ()Landroidx/compose/ui/Modifier;
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenButton {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Z)V
+	public synthetic fun <init> (Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Lkotlin/jvm/functions/Function0;
+	public final fun component3 ()Landroidx/compose/ui/Modifier;
+	public final fun component4 ()Z
+	public final fun copy (Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Z)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenButton;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenButton;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenButton;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEnabled ()Z
+	public final fun getModifier ()Landroidx/compose/ui/Modifier;
+	public final fun getOnClick ()Lkotlin/jvm/functions/Function0;
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenContentV2Kt {
+	public static final fun toBodyContentV2-wH6b6FI (Landroidx/compose/foundation/lazy/LazyListScope;Ljava/util/List;F)V
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenDefaults {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenDefaults;
+	public final fun getHorizontalPadding-D9Ej5fM ()F
+	public final fun getItemArrangement ()Landroidx/compose/foundation/layout/Arrangement$HorizontalOrVertical;
+	public final fun getNoPadding-D9Ej5fM ()F
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenKt {
+	public static final fun LeftAlignedScreen (Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/foundation/layout/Arrangement$Vertical;ZLandroidx/compose/runtime/Composer;II)V
+	public static final fun LeftAlignedScreenV2 (Landroidx/compose/ui/Modifier;Ljava/lang/String;Lkotlinx/collections/immutable/ImmutableList;Ljava/lang/String;Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenButton;Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenButton;Landroidx/compose/runtime/Composer;II)V
+	public static final fun LeftAlignedScreenV2 (Landroidx/compose/ui/Modifier;Ljava/lang/String;Lkotlinx/collections/immutable/ImmutableList;Ljava/lang/String;Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenButton;Luk/gov/android/ui/patterns/leftalignedscreen/LeftAlignedScreenButton;ZLandroidx/compose/runtime/Composer;II)V
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/BottomContentBehaviour : java/lang/Enum {
+	public static final field Adaptive Luk/gov/android/ui/patterns/leftalignedscreen/v3/BottomContentBehaviour;
+	public static final field Fixed Luk/gov/android/ui/patterns/leftalignedscreen/v3/BottomContentBehaviour;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/BottomContentBehaviour;
+	public static fun values ()[Luk/gov/android/ui/patterns/leftalignedscreen/v3/BottomContentBehaviour;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/BottomContentConfig {
+	public static final field $stable I
+	public fun <init> ()V
+	public synthetic fun <init> (JFFLandroidx/compose/ui/Modifier;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (JFFLandroidx/compose/ui/Modifier;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-0d7_KjU ()J
+	public final fun component2-D9Ej5fM ()F
+	public final fun component3-D9Ej5fM ()F
+	public final fun component4 ()Landroidx/compose/ui/Modifier;
+	public final fun copy-yHVYTEw (JFFLandroidx/compose/ui/Modifier;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/BottomContentConfig;
+	public static synthetic fun copy-yHVYTEw$default (Luk/gov/android/ui/patterns/leftalignedscreen/v3/BottomContentConfig;JFFLandroidx/compose/ui/Modifier;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/BottomContentConfig;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBackgroundColor-0d7_KjU ()J
+	public final fun getHorizontalPadding-D9Ej5fM ()F
+	public final fun getModifier ()Landroidx/compose/ui/Modifier;
+	public final fun getVerticalPadding-D9Ej5fM ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/ComposableSingletons$BottomContentKt {
+	public static final field INSTANCE Luk/gov/android/ui/patterns/leftalignedscreen/v3/ComposableSingletons$BottomContentKt;
+	public fun <init> ()V
+	public final fun getLambda$-678146773$patterns ()Lkotlin/jvm/functions/Function2;
+	public final fun getLambda$142467974$patterns ()Lkotlin/jvm/functions/Function2;
+	public final fun getLambda$36100860$patterns ()Lkotlin/jvm/functions/Function2;
+	public final fun getLambda$856715607$patterns ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/ComposableSingletons$MainContentKt {
+	public static final field INSTANCE Luk/gov/android/ui/patterns/leftalignedscreen/v3/ComposableSingletons$MainContentKt;
+	public fun <init> ()V
+	public final fun getLambda$-1434519125$patterns ()Lkotlin/jvm/functions/Function2;
+	public final fun getLambda$-206826537$patterns ()Lkotlin/jvm/functions/Function2;
+	public final fun getLambda$1716516230$patterns ()Lkotlin/jvm/functions/Function2;
+	public final fun getLambda$937105404$patterns ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/ComposableSingletons$TopAppBarContentKt {
+	public static final field INSTANCE Luk/gov/android/ui/patterns/leftalignedscreen/v3/ComposableSingletons$TopAppBarContentKt;
+	public fun <init> ()V
+	public final fun getLambda$-1289553172$patterns ()Lkotlin/jvm/functions/Function3;
+	public final fun getLambda$42171682$patterns ()Lkotlin/jvm/functions/Function3;
+	public final fun getLambda$501282661$patterns ()Lkotlin/jvm/functions/Function3;
+	public final fun getLambda$740479397$patterns ()Lkotlin/jvm/functions/Function2;
+}
+
+public abstract class uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody {
+	public static final field $stable I
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$AnnotatedText : uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody {
+	public static final field $stable I
+	public fun <init> (Landroidx/compose/ui/text/AnnotatedString;Landroidx/compose/ui/Modifier;)V
+	public synthetic fun <init> (Landroidx/compose/ui/text/AnnotatedString;Landroidx/compose/ui/Modifier;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Landroidx/compose/ui/text/AnnotatedString;
+	public final fun component2 ()Landroidx/compose/ui/Modifier;
+	public final fun copy (Landroidx/compose/ui/text/AnnotatedString;Landroidx/compose/ui/Modifier;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$AnnotatedText;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$AnnotatedText;Landroidx/compose/ui/text/AnnotatedString;Landroidx/compose/ui/Modifier;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$AnnotatedText;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getModifier ()Landroidx/compose/ui/Modifier;
+	public final fun getText ()Landroidx/compose/ui/text/AnnotatedString;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$BulletList : uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody {
+	public static final field $stable I
+	public fun <init> (Lkotlinx/collections/immutable/ImmutableList;Luk/gov/android/ui/componentsv2/list/ListTitle;)V
+	public synthetic fun <init> (Lkotlinx/collections/immutable/ImmutableList;Luk/gov/android/ui/componentsv2/list/ListTitle;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun component2 ()Luk/gov/android/ui/componentsv2/list/ListTitle;
+	public final fun copy (Lkotlinx/collections/immutable/ImmutableList;Luk/gov/android/ui/componentsv2/list/ListTitle;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$BulletList;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$BulletList;Lkotlinx/collections/immutable/ImmutableList;Luk/gov/android/ui/componentsv2/list/ListTitle;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$BulletList;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getItems ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun getTitle ()Luk/gov/android/ui/componentsv2/list/ListTitle;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Divider : uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody {
+	public static final field $stable I
+	public fun <init> ()V
+	public synthetic fun <init> (FJLandroidx/compose/ui/Modifier;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (FJLandroidx/compose/ui/Modifier;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-D9Ej5fM ()F
+	public final fun component2-0d7_KjU ()J
+	public final fun component3 ()Landroidx/compose/ui/Modifier;
+	public final fun copy-j79YCno (FJLandroidx/compose/ui/Modifier;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Divider;
+	public static synthetic fun copy-j79YCno$default (Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Divider;FJLandroidx/compose/ui/Modifier;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Divider;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColor-0d7_KjU ()J
+	public final fun getModifier ()Landroidx/compose/ui/Modifier;
+	public final fun getThickness-D9Ej5fM ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Image : uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody {
+	public static final field $stable I
+	public fun <init> (ILjava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/layout/ContentScale;)V
+	public synthetic fun <init> (ILjava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/layout/ContentScale;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()I
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Landroidx/compose/ui/Modifier;
+	public final fun component4 ()Landroidx/compose/ui/layout/ContentScale;
+	public final fun copy (ILjava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/layout/ContentScale;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Image;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Image;ILjava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/layout/ContentScale;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Image;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getContentDescription ()Ljava/lang/String;
+	public final fun getContentScale ()Landroidx/compose/ui/layout/ContentScale;
+	public final fun getImage ()I
+	public final fun getModifier ()Landroidx/compose/ui/Modifier;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$NumberedList : uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody {
+	public static final field $stable I
+	public fun <init> (Lkotlinx/collections/immutable/ImmutableList;Luk/gov/android/ui/componentsv2/list/ListTitle;)V
+	public synthetic fun <init> (Lkotlinx/collections/immutable/ImmutableList;Luk/gov/android/ui/componentsv2/list/ListTitle;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun component2 ()Luk/gov/android/ui/componentsv2/list/ListTitle;
+	public final fun copy (Lkotlinx/collections/immutable/ImmutableList;Luk/gov/android/ui/componentsv2/list/ListTitle;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$NumberedList;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$NumberedList;Lkotlinx/collections/immutable/ImmutableList;Luk/gov/android/ui/componentsv2/list/ListTitle;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$NumberedList;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getList ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun getTitle ()Luk/gov/android/ui/componentsv2/list/ListTitle;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$RowList : uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody {
+	public static final field $stable I
+	public fun <init> (Lkotlinx/collections/immutable/ImmutableList;)V
+	public final fun component1 ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun copy (Lkotlinx/collections/immutable/ImmutableList;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$RowList;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$RowList;Lkotlinx/collections/immutable/ImmutableList;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$RowList;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getRowData ()Lkotlinx/collections/immutable/ImmutableList;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$SecondaryButton : uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZLandroidx/compose/ui/Modifier;)V
+	public synthetic fun <init> (Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZLandroidx/compose/ui/Modifier;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Lkotlin/jvm/functions/Function0;
+	public final fun component3 ()Z
+	public final fun component4 ()Z
+	public final fun component5 ()Landroidx/compose/ui/Modifier;
+	public final fun copy (Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZLandroidx/compose/ui/Modifier;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$SecondaryButton;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$SecondaryButton;Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZZLandroidx/compose/ui/Modifier;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$SecondaryButton;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEnabled ()Z
+	public final fun getModifier ()Landroidx/compose/ui/Modifier;
+	public final fun getOnClick ()Lkotlin/jvm/functions/Function0;
+	public final fun getShowIcon ()Z
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Selection : uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody {
+	public static final field $stable I
+	public fun <init> (Lkotlinx/collections/immutable/ImmutableList;Ljava/lang/Integer;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Luk/gov/android/ui/componentsv2/inputs/radio/GdsRadiosTitle;)V
+	public synthetic fun <init> (Lkotlinx/collections/immutable/ImmutableList;Ljava/lang/Integer;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Luk/gov/android/ui/componentsv2/inputs/radio/GdsRadiosTitle;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun component2 ()Ljava/lang/Integer;
+	public final fun component3 ()Lkotlin/jvm/functions/Function1;
+	public final fun component4 ()Landroidx/compose/ui/Modifier;
+	public final fun component5 ()Luk/gov/android/ui/componentsv2/inputs/radio/GdsRadiosTitle;
+	public final fun copy (Lkotlinx/collections/immutable/ImmutableList;Ljava/lang/Integer;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Luk/gov/android/ui/componentsv2/inputs/radio/GdsRadiosTitle;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Selection;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Selection;Lkotlinx/collections/immutable/ImmutableList;Ljava/lang/Integer;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Luk/gov/android/ui/componentsv2/inputs/radio/GdsRadiosTitle;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Selection;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getItems ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun getModifier ()Landroidx/compose/ui/Modifier;
+	public final fun getOnItemSelected ()Lkotlin/jvm/functions/Function1;
+	public final fun getSelectedItem ()Ljava/lang/Integer;
+	public final fun getTitle ()Luk/gov/android/ui/componentsv2/inputs/radio/GdsRadiosTitle;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Text : uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Landroidx/compose/ui/Modifier;)V
+	public synthetic fun <init> (Ljava/lang/String;Landroidx/compose/ui/Modifier;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Landroidx/compose/ui/Modifier;
+	public final fun copy (Ljava/lang/String;Landroidx/compose/ui/Modifier;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Text;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Text;Ljava/lang/String;Landroidx/compose/ui/Modifier;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Text;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getModifier ()Landroidx/compose/ui/Modifier;
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Title : uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Landroidx/compose/ui/Modifier;Luk/gov/android/ui/componentsv2/heading/GdsHeadingStyle;Luk/gov/android/ui/componentsv2/heading/GdsHeadingAlignment;)V
+	public synthetic fun <init> (Ljava/lang/String;Landroidx/compose/ui/Modifier;Luk/gov/android/ui/componentsv2/heading/GdsHeadingStyle;Luk/gov/android/ui/componentsv2/heading/GdsHeadingAlignment;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Landroidx/compose/ui/Modifier;
+	public final fun component3 ()Luk/gov/android/ui/componentsv2/heading/GdsHeadingStyle;
+	public final fun component4 ()Luk/gov/android/ui/componentsv2/heading/GdsHeadingAlignment;
+	public final fun copy (Ljava/lang/String;Landroidx/compose/ui/Modifier;Luk/gov/android/ui/componentsv2/heading/GdsHeadingStyle;Luk/gov/android/ui/componentsv2/heading/GdsHeadingAlignment;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Title;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Title;Ljava/lang/String;Landroidx/compose/ui/Modifier;Luk/gov/android/ui/componentsv2/heading/GdsHeadingStyle;Luk/gov/android/ui/componentsv2/heading/GdsHeadingAlignment;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Title;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getModifier ()Landroidx/compose/ui/Modifier;
+	public final fun getStyle ()Luk/gov/android/ui/componentsv2/heading/GdsHeadingStyle;
+	public final fun getText ()Ljava/lang/String;
+	public final fun getTextAlign ()Luk/gov/android/ui/componentsv2/heading/GdsHeadingAlignment;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Warning : uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Landroidx/compose/ui/Modifier;)V
+	public synthetic fun <init> (Ljava/lang/String;Landroidx/compose/ui/Modifier;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Landroidx/compose/ui/Modifier;
+	public final fun copy (Ljava/lang/String;Landroidx/compose/ui/Modifier;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Warning;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Warning;Ljava/lang/String;Landroidx/compose/ui/Modifier;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody$Warning;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getModifier ()Landroidx/compose/ui/Modifier;
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenButton {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Z)V
+	public synthetic fun <init> (Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Lkotlin/jvm/functions/Function0;
+	public final fun component3 ()Landroidx/compose/ui/Modifier;
+	public final fun component4 ()Z
+	public final fun copy (Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Z)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenButton;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenButton;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenButton;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEnabled ()Z
+	public final fun getModifier ()Landroidx/compose/ui/Modifier;
+	public final fun getOnClick ()Lkotlin/jvm/functions/Function0;
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenDefaults {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenDefaults;
+	public final fun getBottomContentBehaviour ()Luk/gov/android/ui/patterns/leftalignedscreen/v3/BottomContentBehaviour;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenKt {
+	public static final fun LeftAlignedScreen-GZm5OLo (Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function4;Lkotlin/jvm/functions/Function4;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Luk/gov/android/ui/patterns/leftalignedscreen/v3/MainContentConfig;Luk/gov/android/ui/patterns/leftalignedscreen/v3/BottomContentConfig;Luk/gov/android/ui/patterns/leftalignedscreen/v3/BottomContentBehaviour;JLandroidx/compose/runtime/Composer;III)V
+	public static final fun LeftAlignedScreen-GZm5OLo (Landroidx/compose/ui/Modifier;Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenTopAppBar;Ljava/lang/String;Lkotlinx/collections/immutable/ImmutableList;Ljava/lang/String;Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenButton;Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenButton;Luk/gov/android/ui/patterns/leftalignedscreen/v3/MainContentConfig;Luk/gov/android/ui/patterns/leftalignedscreen/v3/BottomContentConfig;Luk/gov/android/ui/patterns/leftalignedscreen/v3/BottomContentBehaviour;JLandroidx/compose/runtime/Composer;III)V
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenTopAppBar {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/String;Luk/gov/android/ui/componentsv2/topappbar/TopAppBarAlignment;Luk/gov/android/ui/componentsv2/button/IconButtonContent;ZLkotlin/jvm/functions/Function0;Lkotlinx/collections/immutable/ImmutableList;)V
+	public synthetic fun <init> (Ljava/lang/String;Luk/gov/android/ui/componentsv2/topappbar/TopAppBarAlignment;Luk/gov/android/ui/componentsv2/button/IconButtonContent;ZLkotlin/jvm/functions/Function0;Lkotlinx/collections/immutable/ImmutableList;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Luk/gov/android/ui/componentsv2/topappbar/TopAppBarAlignment;
+	public final fun component3 ()Luk/gov/android/ui/componentsv2/button/IconButtonContent;
+	public final fun component4 ()Z
+	public final fun component5 ()Lkotlin/jvm/functions/Function0;
+	public final fun component6 ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun copy (Ljava/lang/String;Luk/gov/android/ui/componentsv2/topappbar/TopAppBarAlignment;Luk/gov/android/ui/componentsv2/button/IconButtonContent;ZLkotlin/jvm/functions/Function0;Lkotlinx/collections/immutable/ImmutableList;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenTopAppBar;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenTopAppBar;Ljava/lang/String;Luk/gov/android/ui/componentsv2/topappbar/TopAppBarAlignment;Luk/gov/android/ui/componentsv2/button/IconButtonContent;ZLkotlin/jvm/functions/Function0;Lkotlinx/collections/immutable/ImmutableList;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenTopAppBar;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getActions ()Lkotlinx/collections/immutable/ImmutableList;
+	public final fun getAlignment ()Luk/gov/android/ui/componentsv2/topappbar/TopAppBarAlignment;
+	public final fun getNavigationButton ()Luk/gov/android/ui/componentsv2/button/IconButtonContent;
+	public final fun getOnNavigationClick ()Lkotlin/jvm/functions/Function0;
+	public final fun getShowDefaultNavigation ()Z
+	public final fun getTitle ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/MainContentConfig {
+	public static final field $stable I
+	public fun <init> ()V
+	public synthetic fun <init> (FFLandroidx/compose/ui/Modifier;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (FFLandroidx/compose/ui/Modifier;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-D9Ej5fM ()F
+	public final fun component2-D9Ej5fM ()F
+	public final fun component3 ()Landroidx/compose/ui/Modifier;
+	public final fun copy-Md-fbLM (FFLandroidx/compose/ui/Modifier;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/MainContentConfig;
+	public static synthetic fun copy-Md-fbLM$default (Luk/gov/android/ui/patterns/leftalignedscreen/v3/MainContentConfig;FFLandroidx/compose/ui/Modifier;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/MainContentConfig;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getHorizontalPadding-D9Ej5fM ()F
+	public final fun getModifier ()Landroidx/compose/ui/Modifier;
+	public final fun getVerticalPadding-D9Ej5fM ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/MainContentParameters {
+	public static final field $stable I
+	public static final field Companion Luk/gov/android/ui/patterns/leftalignedscreen/v3/MainContentParameters$Companion;
+	public fun <init> ()V
+	public fun <init> (Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function4;)V
+	public synthetic fun <init> (Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function4;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lkotlin/jvm/functions/Function3;
+	public final fun component2 ()Lkotlin/jvm/functions/Function4;
+	public final fun copy (Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function4;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/MainContentParameters;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/v3/MainContentParameters;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function4;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/MainContentParameters;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBodyContent ()Lkotlin/jvm/functions/Function4;
+	public final fun getTitleContent ()Lkotlin/jvm/functions/Function3;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/MainContentParameters$Companion {
+	public final fun GenerateDefault-ziNgDLE (Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenBody;FLandroidx/compose/runtime/Composer;I)V
+	public final fun generateDefault (Ljava/lang/String;Lkotlinx/collections/immutable/ImmutableList;Landroidx/compose/runtime/Composer;I)Luk/gov/android/ui/patterns/leftalignedscreen/v3/MainContentParameters;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/TopAppBarContentParameters {
+	public static final field $stable I
+	public static final field Companion Luk/gov/android/ui/patterns/leftalignedscreen/v3/TopAppBarContentParameters$Companion;
+	public fun <init> ()V
+	public fun <init> (Lkotlin/jvm/functions/Function3;)V
+	public synthetic fun <init> (Lkotlin/jvm/functions/Function3;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lkotlin/jvm/functions/Function3;
+	public final fun copy (Lkotlin/jvm/functions/Function3;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/TopAppBarContentParameters;
+	public static synthetic fun copy$default (Luk/gov/android/ui/patterns/leftalignedscreen/v3/TopAppBarContentParameters;Lkotlin/jvm/functions/Function3;ILjava/lang/Object;)Luk/gov/android/ui/patterns/leftalignedscreen/v3/TopAppBarContentParameters;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getTopAppBar ()Lkotlin/jvm/functions/Function3;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/patterns/leftalignedscreen/v3/TopAppBarContentParameters$Companion {
+	public final fun generateDefault (Luk/gov/android/ui/patterns/leftalignedscreen/v3/LeftAlignedScreenTopAppBar;Landroidx/compose/runtime/Composer;I)Luk/gov/android/ui/patterns/leftalignedscreen/v3/TopAppBarContentParameters;
+}
+
+public final class uk/gov/android/ui/patterns/loadingscreen/ComposableSingletons$LoadingScreenKt {
+	public static final field INSTANCE Luk/gov/android/ui/patterns/loadingscreen/ComposableSingletons$LoadingScreenKt;
+	public fun <init> ()V
+	public final fun getLambda$1380999626$patterns ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class uk/gov/android/ui/patterns/loadingscreen/LoadingScreenKt {
+	public static final fun LoadingScreen (Landroidx/compose/ui/Modifier;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class uk/gov/android/ui/patterns/loadingscreen/v2/ComposableSingletons$LoadingScreenKt {
+	public static final field INSTANCE Luk/gov/android/ui/patterns/loadingscreen/v2/ComposableSingletons$LoadingScreenKt;
+	public fun <init> ()V
+	public final fun getLambda$897240129$patterns ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class uk/gov/android/ui/patterns/loadingscreen/v2/LoadingScreenKt {
+	public static final fun LoadingScreen (Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class uk/gov/android/ui/patterns/utils/ModifierExtensions {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/patterns/utils/ModifierExtensions;
+	public final fun keyboardScroll (Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/gestures/ScrollableState;Landroidx/compose/runtime/Composer;I)Landroidx/compose/ui/Modifier;
+}
+
+public final class uk/gov/android/ui/patterns/utils/ModifierExtensionsV3 {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/patterns/utils/ModifierExtensionsV3;
+	public final fun keyboardScroll (Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/gestures/ScrollableState;Landroidx/compose/runtime/Composer;I)Landroidx/compose/ui/Modifier;
+}
+

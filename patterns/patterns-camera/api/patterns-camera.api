@@ -1,0 +1,23 @@
+public final class uk/gov/android/ui/patterns/camera/qr/ModifierExtensions {
+	public static final field $stable I
+	public static final field BORDER_OFFSET F
+	public static final field CANVAS_HEIGHT_MULTIPLIER F
+	public static final field CANVAS_WIDTH_MULTIPLIER F
+	public static final field CENTER_OFFSET_DIVIDER I
+	public static final field INSTANCE Luk/gov/android/ui/patterns/camera/qr/ModifierExtensions;
+	public static final field QR_BORDER_OVERLAY_STROKE_WIDTH I
+	public final fun drawQrOverlayBorder-Bx497Mc (Landroidx/compose/ui/graphics/drawscope/ContentDrawScope;FFJFF)V
+	public static synthetic fun drawQrOverlayBorder-Bx497Mc$default (Luk/gov/android/ui/patterns/camera/qr/ModifierExtensions;Landroidx/compose/ui/graphics/drawscope/ContentDrawScope;FFJFFILjava/lang/Object;)V
+	public final fun drawQrOverlayBorderCentered-Bx497Mc (Landroidx/compose/ui/graphics/drawscope/ContentDrawScope;FFJFF)V
+	public static synthetic fun drawQrOverlayBorderCentered-Bx497Mc$default (Luk/gov/android/ui/patterns/camera/qr/ModifierExtensions;Landroidx/compose/ui/graphics/drawscope/ContentDrawScope;FFJFFILjava/lang/Object;)V
+	public final fun qrScannerOverlay-1wkBAMs (Landroidx/compose/ui/Modifier;JJFF)Landroidx/compose/ui/Modifier;
+	public final fun qrScannerOverlay-1wkBAMs (Landroidx/compose/ui/Modifier;JJLandroidx/compose/ui/unit/Density;F)Landroidx/compose/ui/Modifier;
+	public static synthetic fun qrScannerOverlay-1wkBAMs$default (Luk/gov/android/ui/patterns/camera/qr/ModifierExtensions;Landroidx/compose/ui/Modifier;JJFFILjava/lang/Object;)Landroidx/compose/ui/Modifier;
+	public static synthetic fun qrScannerOverlay-1wkBAMs$default (Luk/gov/android/ui/patterns/camera/qr/ModifierExtensions;Landroidx/compose/ui/Modifier;JJLandroidx/compose/ui/unit/Density;FILjava/lang/Object;)Landroidx/compose/ui/Modifier;
+}
+
+public final class uk/gov/android/ui/patterns/camera/qr/QrScannerScreenKt {
+	public static final fun QrOverlayText-t6yy7ic (Ljava/lang/String;Ljava/lang/String;JJLandroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V
+	public static final fun QrScannerV2 (Landroidx/camera/core/SurfaceRequest;Landroidx/camera/core/Preview;Lkotlinx/coroutines/CoroutineScope;Luk/gov/android/ui/componentsv2/camera/state/camera/CameraHolder$Updater;Landroidx/compose/ui/Modifier;Ljava/lang/String;Ljava/lang/String;Landroidx/camera/core/ImageAnalysis;Landroidx/camera/core/ImageCapture;JJJLkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;III)V
+}
+
