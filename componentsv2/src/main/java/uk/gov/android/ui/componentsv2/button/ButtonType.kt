@@ -156,7 +156,7 @@ object GdsButtonDefaults {
 
     private fun rippleAlpha(pressedAlpha: Float) = RippleAlpha(
         draggedAlpha = RippleDefaults.RippleAlpha.draggedAlpha,
-        focusedAlpha = RippleDefaults.RippleAlpha.focusedAlpha,
+        focusedAlpha = 0f, // The button manages the background colour when focused manually
         hoveredAlpha = RippleDefaults.RippleAlpha.hoveredAlpha,
         pressedAlpha = pressedAlpha,
     )
