@@ -15,6 +15,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import kotlin.time.Duration.Companion.milliseconds
 import kotlinx.coroutines.delay
 import uk.gov.android.ui.componentsv2.R
 import uk.gov.android.ui.componentsv2.button.ButtonIcon
@@ -35,51 +36,63 @@ fun PrimaryButtonDemo(modifier: Modifier = Modifier) {
             .padding(smallPadding),
         verticalArrangement = Arrangement.spacedBy(smallPadding),
     ) {
-        var isIconButtonLoading by remember { mutableStateOf(false) }
-        var isPrimaryButtonLoading by remember { mutableStateOf(false) }
+        var areButtonsLoading by remember { mutableStateOf(false) }
 
-        LaunchedEffect(isIconButtonLoading) {
-            if (isIconButtonLoading) {
-                delay(BUTTON_LOADING_DURATION)
-                isIconButtonLoading = false
+        LaunchedEffect(areButtonsLoading) {
+            if (areButtonsLoading) {
+                delay(BUTTON_LOADING_DURATION.milliseconds)
+                areButtonsLoading = false
             }
         }
 
-        LaunchedEffect(isPrimaryButtonLoading) {
-            if (isPrimaryButtonLoading) {
-                delay(BUTTON_LOADING_DURATION)
-                isPrimaryButtonLoading = false
-            }
-        }
+        // Primary Button
+        GdsButton(
+            text = "Primary button",
+            buttonType = ButtonTypeV2.Primary(),
+            onClick = { },
+            enabled = true,
+            loading = areButtonsLoading,
+            modifier = Modifier.fillMaxWidth(),
+        )
 
         // Primary Button with Icon
         GdsButton(
-            text = stringResource(R.string.primary_button),
+            text = "With icon",
             icon = ButtonIcon.opensExternalDestination(ExternalDestination.WebBrowser),
             buttonType = ButtonTypeV2.Primary(),
-            onClick = { isIconButtonLoading = true },
+            onClick = { },
             enabled = true,
-            loading = isIconButtonLoading,
+            loading = areButtonsLoading,
+            modifier = Modifier.fillMaxWidth(),
+        )
+
+        // Primary in Destructive style
+        GdsButton(
+            text = "Destructive style",
+            buttonType = ButtonTypeV2.Destructive(),
+            onClick = { },
+            enabled = true,
+            loading = areButtonsLoading,
+            modifier = Modifier.fillMaxWidth(),
+        )
+
+        // Loading button
+        GdsButton(
+            text = "Show loading",
+            buttonType = ButtonTypeV2.Primary(),
+            onClick = { areButtonsLoading = true },
+            enabled = true,
+            loading = areButtonsLoading,
             modifier = Modifier.fillMaxWidth(),
         )
 
         // Disabled Primary button with Icon
         GdsButton(
-            text = stringResource(R.string.primary_button),
+            text = "Disabled with icon",
             icon = ButtonIcon.opensExternalDestination(ExternalDestination.WebBrowser),
             buttonType = ButtonTypeV2.Primary(),
             onClick = { },
             enabled = false,
-            modifier = Modifier.fillMaxWidth(),
-        )
-
-        // Primary Button
-        GdsButton(
-            text = stringResource(R.string.primary_button),
-            buttonType = ButtonTypeV2.Primary(),
-            onClick = { isPrimaryButtonLoading = true },
-            enabled = true,
-            loading = isPrimaryButtonLoading,
             modifier = Modifier.fillMaxWidth(),
         )
 
@@ -90,9 +103,8 @@ fun PrimaryButtonDemo(modifier: Modifier = Modifier) {
                 ExternalDestination.PlayStore,
             ),
             buttonType = ButtonTypeV2.Primary(),
-            onClick = { isIconButtonLoading = true },
+            onClick = { },
             enabled = true,
-            loading = isIconButtonLoading,
             modifier = Modifier.fillMaxWidth(),
         )
 
