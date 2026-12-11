@@ -24,6 +24,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.minimumInteractiveComponentSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.ReadOnlyComposable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
@@ -41,6 +42,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.PreviewLightDark
 import androidx.compose.ui.tooling.preview.PreviewParameter
 import androidx.compose.ui.unit.dp
+import org.jetbrains.annotations.VisibleForTesting
 import uk.gov.android.ui.componentsv2.R
 import uk.gov.android.ui.componentsv2.button.buttonparameters.ButtonParametersV2
 import uk.gov.android.ui.componentsv2.button.previewparameterprovider.ButtonParameterPreviewProviderV2
@@ -91,9 +93,9 @@ fun GdsButton(
     val checkIfDisabled = !(!enabled || loading)
     val shadowColor = setShadowColors(buttonType, checkIfDisabled, isFocused)
     val loadingContentDescription = stringResource(R.string.loading_content_desc)
-    val colour = getRippleColour(buttonType, isFocused)
+    val rippleColour = getRippleColour(buttonType, isFocused)
     CompositionLocalProvider(
-        LocalRippleConfiguration provides GdsButtonDefaults.gdsRippleConfig(colour),
+        LocalRippleConfiguration provides GdsButtonDefaults.gdsRippleConfig(rippleColour),
     ) {
         val borderModifier = if (buttonType is ButtonTypeV2.SecondaryOutlined) {
             val borderColor = if (isFocused) {
@@ -416,9 +418,10 @@ internal fun ButtonPreviewV2(
     }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
+@VisibleForTesting
 @Composable
-private fun getRippleColour(buttonType: ButtonTypeV2, isInFocus: Boolean): Color = when {
+@ReadOnlyComposable
+internal fun getRippleColour(buttonType: ButtonTypeV2, isInFocus: Boolean): Color = when {
     isInFocus -> GdsLocalColorScheme.current.focusButtonHighlighted
 
     buttonType is ButtonTypeV2.Primary -> GdsLocalColorScheme.current.primaryButtonHighlighted
