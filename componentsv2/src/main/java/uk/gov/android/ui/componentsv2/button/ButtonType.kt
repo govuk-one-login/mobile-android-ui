@@ -154,12 +154,11 @@ object GdsButtonDefaults {
         .padding(horizontal = smallPadding)
         .padding(top = smallPadding)
 
-    private const val RIPPLE_ALPHA = 0.1f
-    private val rippleAlpha = RippleAlpha(
+    private fun rippleAlpha(pressedAlpha: Float) = RippleAlpha(
         draggedAlpha = RippleDefaults.RippleAlpha.draggedAlpha,
-        focusedAlpha = RippleDefaults.RippleAlpha.focusedAlpha,
+        focusedAlpha = 0f, // The button manages the background colour when focused manually
         hoveredAlpha = RippleDefaults.RippleAlpha.hoveredAlpha,
-        pressedAlpha = RIPPLE_ALPHA,
+        pressedAlpha = pressedAlpha,
     )
 
     @Composable
@@ -245,9 +244,8 @@ object GdsButtonDefaults {
         disabledContentColor = GdsLocalColorScheme.current.disabledButtonContent,
     )
 
-    @OptIn(ExperimentalMaterial3Api::class)
     fun gdsRippleConfig(colour: Color): RippleConfiguration = RippleConfiguration(
         color = colour,
-        rippleAlpha = rippleAlpha,
+        rippleAlpha = rippleAlpha(pressedAlpha = colour.alpha),
     )
 }
