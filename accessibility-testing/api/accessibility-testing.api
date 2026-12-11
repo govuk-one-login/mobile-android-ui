@@ -1,0 +1,45 @@
+public final class uk/gov/android/ui/accessibility/AccessibilityHelper {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/accessibility/AccessibilityHelper;
+	public final fun performAccessibilityCheck (Landroidx/compose/ui/test/junit4/AndroidComposeTestRule;Lcom/google/android/apps/common/testing/accessibility/framework/integrations/espresso/AccessibilityValidator;Lkotlin/jvm/functions/Function2;)V
+	public static synthetic fun performAccessibilityCheck$default (Luk/gov/android/ui/accessibility/AccessibilityHelper;Landroidx/compose/ui/test/junit4/AndroidComposeTestRule;Lcom/google/android/apps/common/testing/accessibility/framework/integrations/espresso/AccessibilityValidator;Lkotlin/jvm/functions/Function2;ILjava/lang/Object;)V
+}
+
+public final class uk/gov/android/ui/accessibility/AccessibilityViewCheckResultMatchers {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/accessibility/AccessibilityViewCheckResultMatchers;
+	public final fun hasAccessibilityHierarchyCheck (Ljava/lang/Class;)Lorg/hamcrest/Matcher;
+	public final fun hasAccessibilityHierarchyCheck (Lkotlin/reflect/KClass;)Lorg/hamcrest/Matcher;
+	public final fun hasAccessibilityHierarchyCheck (Lorg/hamcrest/Matcher;)Lorg/hamcrest/Matcher;
+	public final fun hasAccessibilityHierarchyCheckResult (Lcom/google/android/apps/common/testing/accessibility/framework/AccessibilityHierarchyCheckResult;)Lorg/hamcrest/Matcher;
+	public final fun hasAccessibilityHierarchyCheckResult (Lorg/hamcrest/Matcher;)Lorg/hamcrest/Matcher;
+	public final fun hasElement (Lcom/google/android/apps/common/testing/accessibility/framework/uielement/ViewHierarchyElement;)Lorg/hamcrest/Matcher;
+	public final fun hasElement (Lorg/hamcrest/Matcher;)Lorg/hamcrest/Matcher;
+	public final fun hasMessage (Ljava/lang/CharSequence;)Lorg/hamcrest/Matcher;
+	public final fun hasMessage (Lorg/hamcrest/Matcher;)Lorg/hamcrest/Matcher;
+	public final fun hasMetadata (Lcom/google/android/apps/common/testing/accessibility/framework/ResultMetadata;)Lorg/hamcrest/Matcher;
+	public final fun hasMetadata (Lorg/hamcrest/Matcher;)Lorg/hamcrest/Matcher;
+	public final fun hasResultId (I)Lorg/hamcrest/Matcher;
+	public final fun hasResultId (Lorg/hamcrest/Matcher;)Lorg/hamcrest/Matcher;
+	public final fun hasSourceCheckClass (Ljava/lang/Class;)Lorg/hamcrest/Matcher;
+	public final fun hasSourceCheckClass (Lkotlin/reflect/KClass;)Lorg/hamcrest/Matcher;
+	public final fun hasSourceCheckClass (Lorg/hamcrest/Matcher;)Lorg/hamcrest/Matcher;
+	public final fun hasSuppressedResultCopy (Lcom/google/android/apps/common/testing/accessibility/framework/AccessibilityViewCheckResult;)Lorg/hamcrest/Matcher;
+	public final fun hasSuppressedResultCopy (Lorg/hamcrest/Matcher;)Lorg/hamcrest/Matcher;
+	public final fun hasType (Lcom/google/android/apps/common/testing/accessibility/framework/AccessibilityCheckResult$AccessibilityCheckResultType;)Lorg/hamcrest/Matcher;
+	public final fun hasType (Lorg/hamcrest/Matcher;)Lorg/hamcrest/Matcher;
+	public final fun hasView (Landroid/view/View;)Lorg/hamcrest/Matcher;
+	public final fun hasView (Lorg/hamcrest/Matcher;)Lorg/hamcrest/Matcher;
+	public final fun hasViewImage (Lcom/google/android/apps/common/testing/accessibility/framework/utils/contrast/Image;)Lorg/hamcrest/Matcher;
+	public final fun hasViewImage (Lorg/hamcrest/Matcher;)Lorg/hamcrest/Matcher;
+}
+
+public final class uk/gov/android/ui/accessibility/ComposableSingletons$AccessibilityHelperKt {
+	public static final field INSTANCE Luk/gov/android/ui/accessibility/ComposableSingletons$AccessibilityHelperKt;
+	public fun <init> ()V
+	public final fun getLambda$-871923527$accessibility_testing ()Lkotlin/jvm/functions/Function2;
+	public final fun getLambda$1701991093$accessibility_testing ()Lkotlin/jvm/functions/Function3;
+	public final fun getLambda$521705637$accessibility_testing ()Lkotlin/jvm/functions/Function2;
+	public final fun getLambda$869062345$accessibility_testing ()Lkotlin/jvm/functions/Function3;
+}
+
