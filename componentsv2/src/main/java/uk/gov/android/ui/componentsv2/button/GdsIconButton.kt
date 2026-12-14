@@ -1,23 +1,22 @@
 package uk.gov.android.ui.componentsv2.button
 
 import androidx.annotation.StringRes
+import androidx.annotation.VisibleForTesting
 import androidx.compose.foundation.layout.size
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.outlined.Info
-import androidx.compose.material.ripple.RippleAlpha
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.IconButtonColors
 import androidx.compose.material3.IconButtonDefaults
 import androidx.compose.material3.LocalRippleConfiguration
-import androidx.compose.material3.RippleConfiguration
-import androidx.compose.material3.RippleDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.ReadOnlyComposable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -62,17 +61,9 @@ fun GdsIconButton(
 ) {
     var focusStateEnabled by remember { mutableStateOf(false) }
     val colors = getFocusStateColors(focusStateEnabled)
-    val rippleAlpha = RippleAlpha(
-        draggedAlpha = RippleDefaults.RippleAlpha.draggedAlpha,
-        focusedAlpha = RippleDefaults.RippleAlpha.focusedAlpha,
-        hoveredAlpha = RippleDefaults.RippleAlpha.hoveredAlpha,
-        pressedAlpha = RIPPLE_ALPHA,
-    )
-    val gdsRippleConfiguration = RippleConfiguration(
-        color = getRippleColour(focusStateEnabled),
-        rippleAlpha = rippleAlpha,
-    )
-    CompositionLocalProvider(LocalRippleConfiguration provides gdsRippleConfiguration) {
+    val rippleColor = getIconButtonRippleColor(focusStateEnabled)
+    val rippleConfig = GdsButtonDefaults.gdsRippleConfig(rippleColor)
+    CompositionLocalProvider(LocalRippleConfiguration provides rippleConfig) {
         IconButton(
             modifier = modifier
                 .size(size)
@@ -105,7 +96,9 @@ private fun getFocusStateColors(focusState: Boolean) = if (focusState) {
 }
 
 @Composable
-private fun getRippleColour(isInFocus: Boolean) = if (isInFocus) {
+@ReadOnlyComposable
+@VisibleForTesting
+internal fun getIconButtonRippleColor(isInFocus: Boolean) = if (isInFocus) {
     GdsLocalColorScheme.current.focusButtonHighlighted
 } else {
     GdsLocalColorScheme.current.secondaryTextAndSymbolButtonHighlighted
@@ -205,5 +198,3 @@ internal fun GdsIconButtonPreview(
         )
     }
 }
-
-private const val RIPPLE_ALPHA = 0.1f

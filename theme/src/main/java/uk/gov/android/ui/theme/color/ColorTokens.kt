@@ -45,16 +45,16 @@ internal object LightTokens {
          * No token is defined here because this colour already exists in M3 as On Primary.
          */
         val PrimaryTextAndSymbol = BaseColors.Undefined
-        val PrimaryHighlighted = BaseColors.Green8
+        val PrimaryHighlighted = BaseColors.WhiteAlpha10
         val FocusState = BaseColors.Yellow1
         val FocusStateTextAndSymbol = BaseColors.Black1
-        val FocusStateHighlighted = BaseColors.Yellow4
+        val FocusStateHighlighted = BaseColors.Black1Alpha10
 
         /**
          * No token is defined here because this colour already exists in M3 as Secondary.
          */
         val SecondaryTextAndSymbol = BaseColors.Undefined
-        val SecondaryTextAndSymbolHighlighted = BaseColors.Green8
+        val SecondaryTextAndSymbolHighlighted = BaseColors.Green1Alpha10
         val Disabled = BaseColors.Grey3
         val DisabledTextAndSymbol = BaseColors.Charcoal1
 
@@ -67,14 +67,14 @@ internal object LightTokens {
          * No token is defined here because this colour already exists in M3 as On Error.
          */
         val DestructiveTextAndSymbol = BaseColors.Undefined
-        val DestructiveHighlighted = BaseColors.Red4
+        val DestructiveHighlighted = BaseColors.WhiteAlpha10
         val NativeButtonText = BaseColors.Green1
 
         /**
          * No token is defined here because this colour already exists in M3 as On Error Container.
          */
         val DestructiveNativeButtonText = BaseColors.Undefined
-        val DestructiveNativeButtonTextHighlighted = BaseColors.Red4
+        val DestructiveNativeButtonTextHighlighted = BaseColors.Red1Alpha10
         val SecondaryOutlined = BaseColors.White
         val Shadow = BaseColors.Green5
         val DisabledShadow = BaseColors.Grey6
@@ -196,16 +196,16 @@ internal object DarkTokens {
          * No token is defined here because this colour already exists in M3 as On Primary.
          */
         val PrimaryTextAndSymbol = BaseColors.Undefined
-        val PrimaryHighlighted = BaseColors.Green7
+        val PrimaryHighlighted = BaseColors.WhiteAlpha10
         val FocusState = BaseColors.Yellow1
         val FocusStateTextAndSymbol = BaseColors.Black1
-        val FocusStateHighlighted = BaseColors.Yellow4
+        val FocusStateHighlighted = BaseColors.Black1Alpha10
 
         /**
          * No token is defined here because this colour already exists in M3 as Secondary.
          */
         val SecondaryTextAndSymbol = BaseColors.Undefined
-        val SecondaryTextAndSymbolHighlighted = BaseColors.Green6
+        val SecondaryTextAndSymbolHighlighted = BaseColors.Green3Alpha10
         val Disabled = BaseColors.Grey3
         val DisabledTextAndSymbol = BaseColors.Charcoal1
 
@@ -218,14 +218,14 @@ internal object DarkTokens {
          * No token is defined here because this colour already exists in M3 as On Error.
          */
         val DestructiveTextAndSymbol = BaseColors.Undefined
-        val DestructiveHighlighted = BaseColors.Red4
+        val DestructiveHighlighted = BaseColors.WhiteAlpha10
         val NativeButtonText = BaseColors.Green3
 
         /**
          * No token is defined here because this colour already exists in M3 as On Error Container.
          */
         val DestructiveNativeButtonText = BaseColors.Undefined
-        val DestructiveNativeButtonTextHighlighted = BaseColors.Red5
+        val DestructiveNativeButtonTextHighlighted = BaseColors.Red2Alpha10
         val SecondaryOutlined = BaseColors.Black1
         val Shadow = BaseColors.Green5
         val DisabledShadow = BaseColors.Grey6

@@ -23,6 +23,10 @@ dependencies {
     implementation(libs.bundles.compose)
     implementation(libs.androidx.activity.compose)
 
+    testFixturesImplementation(libs.android.tools.layoutlib.api)
+    testFixturesImplementation(platform(libs.androidx.compose.bom))
+    testFixturesImplementation(libs.androidx.compose.ui)
+
     testImplementation(libs.junit.jupiter)
     testRuntimeOnly(libs.junit.vintage)
     testImplementation(platform(libs.junit.bom))
