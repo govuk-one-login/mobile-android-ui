@@ -3,7 +3,7 @@ package uk.gov.android.ui.theme.swatch
 import android.content.res.Configuration
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.material3.MaterialTheme
@@ -39,7 +39,7 @@ fun Swatch(modifier: Modifier = Modifier, data: SwatchColor) {
                 Modifier
                     .background(backgroundColor)
                     .width(swatchSize)
-                    .aspectRatio(ASPECT_RATIO)
+                    .heightIn(min = swatchSize / ASPECT_RATIO)
                     .padding(spacingDouble),
 
             ),
