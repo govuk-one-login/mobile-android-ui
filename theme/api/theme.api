@@ -1,0 +1,486 @@
+public final class uk/gov/android/ui/theme/DimensionsKt {
+	public static final field ROW_DISTRIBUTION F
+	public static final fun getAppIcon ()F
+	public static final fun getBannerElevation ()F
+	public static final fun getBannerShapeSize ()F
+	public static final fun getBulletPointWidthIncPadding ()F
+	public static final fun getBulletSize ()F
+	public static final fun getButtonContentHorizontal ()F
+	public static final fun getButtonContentVertical ()F
+	public static final fun getButtonLineHeight ()J
+	public static final fun getButtonShadowSize ()F
+	public static final fun getButtonTextSize ()J
+	public static final fun getCardBorderWidth ()F
+	public static final fun getCardShadow ()F
+	public static final fun getChipImageThumbnailHeight ()F
+	public static final fun getChipImageThumbnailWidth ()F
+	public static final fun getCloseButtonSize ()F
+	public static final fun getDividerThickness ()F
+	public static final fun getErrorIcon ()F
+	public static final fun getLargePadding ()F
+	public static final fun getLineHeightB1 ()J
+	public static final fun getLineHeightB2 ()J
+	public static final fun getLineHeightB3 ()J
+	public static final fun getLineHeightB4 ()J
+	public static final fun getLineHeightB5 ()J
+	public static final fun getLineHeightH1 ()J
+	public static final fun getLineHeightH2 ()J
+	public static final fun getLineHeightH3 ()J
+	public static final fun getLineHeightH4 ()J
+	public static final fun getListItemLeftPadding ()F
+	public static final fun getListItemRightPadding ()F
+	public static final fun getListItemTitleBottomPadding ()F
+	public static final fun getListItemTopPadding ()F
+	public static final fun getMediumPadding ()F
+	public static final fun getMinimumTouchTarget ()F
+	public static final fun getRadioButtonMinHeight ()F
+	public static final fun getScannedImageThumbnailHeight ()F
+	public static final fun getScannedImageThumbnailWidth ()F
+	public static final fun getSmallPadding ()F
+	public static final fun getSpacingDouble ()F
+	public static final fun getSpacingQuadruple ()F
+	public static final fun getSpacingSingle ()F
+	public static final fun getSpacingSingleAndAHalf ()F
+	public static final fun getSpacingTriple ()F
+	public static final fun getSwatchSize ()F
+	public static final fun getTextSizeBody ()J
+	public static final fun getTextSizeCallout ()J
+	public static final fun getTextSizeCaption ()J
+	public static final fun getTextSizeFootnote ()J
+	public static final fun getTextSizeH1 ()J
+	public static final fun getTextSizeH2 ()J
+	public static final fun getTextSizeH3 ()J
+	public static final fun getTextSizeH4 ()J
+	public static final fun getTextSizeSubheadline ()J
+	public static final fun getTileCornerRadius ()F
+	public static final fun getXsmallPadding ()F
+}
+
+public final class uk/gov/android/ui/theme/color/BaseColors {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/theme/color/BaseColors;
+	public final fun getBlack1-0d7_KjU ()J
+	public final fun getBlack1Alpha10-0d7_KjU ()J
+	public final fun getBlack2-0d7_KjU ()J
+	public final fun getBlack2Alpha12-0d7_KjU ()J
+	public final fun getBlack2Alpha15-0d7_KjU ()J
+	public final fun getBlack2Alpha20-0d7_KjU ()J
+	public final fun getBlack2Alpha30-0d7_KjU ()J
+	public final fun getBlack2Alpha5-0d7_KjU ()J
+	public final fun getBlack2Alpha50-0d7_KjU ()J
+	public final fun getBlue1-0d7_KjU ()J
+	public final fun getBlue2-0d7_KjU ()J
+	public final fun getBlue3-0d7_KjU ()J
+	public final fun getCharcoal1-0d7_KjU ()J
+	public final fun getCharcoal2-0d7_KjU ()J
+	public final fun getDepartmentForTransport-0d7_KjU ()J
+	public final fun getGold1-0d7_KjU ()J
+	public final fun getGold1Alpha25-0d7_KjU ()J
+	public final fun getGold2-0d7_KjU ()J
+	public final fun getGold3-0d7_KjU ()J
+	public final fun getGreen1-0d7_KjU ()J
+	public final fun getGreen10-0d7_KjU ()J
+	public final fun getGreen1Alpha10-0d7_KjU ()J
+	public final fun getGreen2-0d7_KjU ()J
+	public final fun getGreen3-0d7_KjU ()J
+	public final fun getGreen3Alpha10-0d7_KjU ()J
+	public final fun getGreen4-0d7_KjU ()J
+	public final fun getGreen5-0d7_KjU ()J
+	public final fun getGreen6-0d7_KjU ()J
+	public final fun getGreen7-0d7_KjU ()J
+	public final fun getGreen8-0d7_KjU ()J
+	public final fun getGreen9-0d7_KjU ()J
+	public final fun getGrey1-0d7_KjU ()J
+	public final fun getGrey2-0d7_KjU ()J
+	public final fun getGrey3-0d7_KjU ()J
+	public final fun getGrey4-0d7_KjU ()J
+	public final fun getGrey5-0d7_KjU ()J
+	public final fun getGrey6-0d7_KjU ()J
+	public final fun getGrey7-0d7_KjU ()J
+	public final fun getGrey8-0d7_KjU ()J
+	public final fun getGrey9-0d7_KjU ()J
+	public final fun getHMRevenueAndCustoms-0d7_KjU ()J
+	public final fun getHomeOffice-0d7_KjU ()J
+	public final fun getMinistryOfDefence-0d7_KjU ()J
+	public final fun getPink1-0d7_KjU ()J
+	public final fun getPink2-0d7_KjU ()J
+	public final fun getPink3-0d7_KjU ()J
+	public final fun getPink4-0d7_KjU ()J
+	public final fun getRed1-0d7_KjU ()J
+	public final fun getRed1Alpha10-0d7_KjU ()J
+	public final fun getRed2-0d7_KjU ()J
+	public final fun getRed2Alpha10-0d7_KjU ()J
+	public final fun getRed3-0d7_KjU ()J
+	public final fun getRed4-0d7_KjU ()J
+	public final fun getRed5-0d7_KjU ()J
+	public final fun getRed6-0d7_KjU ()J
+	public final fun getTeal1-0d7_KjU ()J
+	public final fun getUndefined-0d7_KjU ()J
+	public final fun getWhite-0d7_KjU ()J
+	public final fun getWhiteAlpha10-0d7_KjU ()J
+	public final fun getWhiteAlpha50-0d7_KjU ()J
+	public final fun getYellow1-0d7_KjU ()J
+	public final fun getYellow2-0d7_KjU ()J
+	public final fun getYellow3-0d7_KjU ()J
+	public final fun getYellow4-0d7_KjU ()J
+	public final fun getYellow5-0d7_KjU ()J
+}
+
+public final class uk/gov/android/ui/theme/color/ColorSchemesKt {
+	public static final fun extendedDarkColorScheme-6KDtML8 (JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJ)Luk/gov/android/ui/theme/m3/CustomColorsScheme;
+	public static synthetic fun extendedDarkColorScheme-6KDtML8$default (JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJIILjava/lang/Object;)Luk/gov/android/ui/theme/m3/CustomColorsScheme;
+	public static final fun extendedLightColorScheme-k09Zkbo (JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJLandroidx/compose/runtime/Composer;IIIIIIII)Luk/gov/android/ui/theme/m3/CustomColorsScheme;
+}
+
+public final class uk/gov/android/ui/theme/ext/ColorExtKt {
+	public static final fun fallbackTo--OWjLjI (JJ)J
+	public static final fun isDark-8_81llA (J)Z
+	public static final fun isLight-8_81llA (J)Z
+	public static final fun toHex-8_81llA (J)I
+	public static final fun toHexString-8_81llA (J)Ljava/lang/String;
+	public static final fun toHexStringWithAlpha-8_81llA (J)Ljava/lang/String;
+	public static final fun toHexWithAlpha-8_81llA (J)J
+}
+
+public final class uk/gov/android/ui/theme/m3/Backgrounds {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/theme/m3/Backgrounds;
+	public final fun getCard ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getDialogue ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getMenuItem ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getMenuItemHighlighted ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getNavigationBar ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getQrScanner ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getQrScannerPrompt ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getRow ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getScreen ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getStatusOverlay ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getTopBar ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getTopBarScrolled ()Luk/gov/android/ui/theme/m3/ColorPair;
+}
+
+public final class uk/gov/android/ui/theme/m3/Borders {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/theme/m3/Borders;
+	public final fun getCard ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getQrScanner ()Luk/gov/android/ui/theme/m3/ColorPair;
+}
+
+public final class uk/gov/android/ui/theme/m3/Buttons {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/theme/m3/Buttons;
+	public final fun getDestructive ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getDestructiveHighlighted ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getDestructiveNativeButtonText ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getDestructiveNativeButtonTextHighlighted ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getDestructiveShadow ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getDestructiveTextAndSymbol ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getDisabled ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getDisabledShadow ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getDisabledTextAndSymbol ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getFocusState ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getFocusStateHighlighted ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getFocusStateShadow ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getFocusStateTextAndSymbol ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getNativeButtonText ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getPrimary ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getPrimaryHighlighted ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getPrimaryTextAndSymbol ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getSecondaryOutlined ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getSecondaryTextAndSymbol ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getSecondaryTextAndSymbolHighlighted ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getShadow ()Luk/gov/android/ui/theme/m3/ColorPair;
+}
+
+public final class uk/gov/android/ui/theme/m3/ColorKt {
+	public static final fun customDynamicColor-RFnl5yQ (JJLandroidx/compose/runtime/Composer;I)J
+	public static final fun getAdminButton ()J
+	public static final fun getScrim ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public static final fun toMappedColors (Luk/gov/android/ui/theme/m3/ColorPair;Landroidx/compose/runtime/Composer;I)J
+}
+
+public final class uk/gov/android/ui/theme/m3/ColorPair {
+	public static final field $stable I
+	public synthetic fun <init> (JJILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (JJLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-0d7_KjU ()J
+	public final fun component2-0d7_KjU ()J
+	public final fun copy--OWjLjI (JJ)Luk/gov/android/ui/theme/m3/ColorPair;
+	public static synthetic fun copy--OWjLjI$default (Luk/gov/android/ui/theme/m3/ColorPair;JJILjava/lang/Object;)Luk/gov/android/ui/theme/m3/ColorPair;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDark-0d7_KjU ()J
+	public final fun getLight-0d7_KjU ()J
+	public fun hashCode ()I
+	public final fun setDark-8_81llA (J)V
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/theme/m3/ColorSchemeKt {
+	public static final fun getDarkColorPaletteV2 ()Landroidx/compose/material3/ColorScheme;
+	public static final fun getLightColorPaletteV2 ()Landroidx/compose/material3/ColorScheme;
+}
+
+public final class uk/gov/android/ui/theme/m3/ComposableSingletons$ShapesKt {
+	public static final field INSTANCE Luk/gov/android/ui/theme/m3/ComposableSingletons$ShapesKt;
+	public fun <init> ()V
+	public final fun getLambda$-1537890953$theme ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class uk/gov/android/ui/theme/m3/ComposableSingletons$ThemeKt {
+	public static final field INSTANCE Luk/gov/android/ui/theme/m3/ComposableSingletons$ThemeKt;
+	public fun <init> ()V
+	public final fun getLambda$-634602962$theme ()Lkotlin/jvm/functions/Function2;
+	public final fun getLambda$1089794737$theme ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class uk/gov/android/ui/theme/m3/ComposableSingletons$TypographyKt {
+	public static final field INSTANCE Luk/gov/android/ui/theme/m3/ComposableSingletons$TypographyKt;
+	public fun <init> ()V
+	public final fun getLambda$-1345680065$theme ()Lkotlin/jvm/functions/Function2;
+	public final fun getLambda$-1741205571$theme ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class uk/gov/android/ui/theme/m3/CustomColorsScheme {
+	public static final field $stable I
+	public fun <init> ()V
+	public synthetic fun <init> (JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getBorderCard-0d7_KjU ()J
+	public final fun getBorderQrScanner-0d7_KjU ()J
+	public final fun getButtonShadow-0d7_KjU ()J
+	public final fun getCardBackground-0d7_KjU ()J
+	public final fun getDestructiveButtonHighlighted-0d7_KjU ()J
+	public final fun getDestructiveButtonShadow-0d7_KjU ()J
+	public final fun getDestructiveIcon-0d7_KjU ()J
+	public final fun getDestructiveNativeButtonText-0d7_KjU ()J
+	public final fun getDestructiveNativeButtonTextHighlighted-0d7_KjU ()J
+	public final fun getDialogBackground-0d7_KjU ()J
+	public final fun getDisabledButton-0d7_KjU ()J
+	public final fun getDisabledButtonContent-0d7_KjU ()J
+	public final fun getDisabledButtonShadow-0d7_KjU ()J
+	public final fun getDividerCard-0d7_KjU ()J
+	public final fun getDividerDefault-0d7_KjU ()J
+	public final fun getDividerRow-0d7_KjU ()J
+	public final fun getErrorIcon-0d7_KjU ()J
+	public final fun getFocusButtonHighlighted-0d7_KjU ()J
+	public final fun getFocusState-0d7_KjU ()J
+	public final fun getFocusStateContent-0d7_KjU ()J
+	public final fun getFocusStateShadow-0d7_KjU ()J
+	public final fun getIconDefault-0d7_KjU ()J
+	public final fun getLinkDefault-0d7_KjU ()J
+	public final fun getListBackground-0d7_KjU ()J
+	public final fun getMenuItem-0d7_KjU ()J
+	public final fun getMenuItemBackground-0d7_KjU ()J
+	public final fun getMenuItemHighlighted-0d7_KjU ()J
+	public final fun getMenuItemHighlightedBackground-0d7_KjU ()J
+	public final fun getNativeButtonText-0d7_KjU ()J
+	public final fun getNavigationBarBackground-0d7_KjU ()J
+	public final fun getNavigationBarContent-0d7_KjU ()J
+	public final fun getNavigationBarSelectedState-0d7_KjU ()J
+	public final fun getPrimaryButtonHighlighted-0d7_KjU ()J
+	public final fun getQrScannerBackground-0d7_KjU ()J
+	public final fun getQrScannerPromptBackground-0d7_KjU ()J
+	public final fun getQrScannerText-0d7_KjU ()J
+	public final fun getRowBackground-0d7_KjU ()J
+	public final fun getSecondaryOutlinedBackground-0d7_KjU ()J
+	public final fun getSecondaryTextAndSymbolButtonHighlighted-0d7_KjU ()J
+	public final fun getSelectedBackgroundSwitch-0d7_KjU ()J
+	public final fun getSelectedHandleSwitch-0d7_KjU ()J
+	public final fun getSelectedRadioButton-0d7_KjU ()J
+	public final fun getSpinnerIcon-0d7_KjU ()J
+	public final fun getStatusOverlayBackground-0d7_KjU ()J
+	public final fun getStatusOverlayContent-0d7_KjU ()J
+	public final fun getSuccessIcon-0d7_KjU ()J
+	public final fun getTopBarBackground-0d7_KjU ()J
+	public final fun getTopBarIcon-0d7_KjU ()J
+	public final fun getTopBarScrolledBackground-0d7_KjU ()J
+	public final fun getTopBarTitle-0d7_KjU ()J
+	public final fun getUnselectedBackgroundSwitch-0d7_KjU ()J
+	public final fun getUnselectedBorderAndHandleSwitch-0d7_KjU ()J
+	public final fun getUnselectedRadioButton-0d7_KjU ()J
+}
+
+public final class uk/gov/android/ui/theme/m3/Dividers {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/theme/m3/Dividers;
+	public final fun getCard ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getDefault ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getRow ()Luk/gov/android/ui/theme/m3/ColorPair;
+}
+
+public final class uk/gov/android/ui/theme/m3/ExtraTypographyPreviewParams {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/theme/m3/ExtraTypographyPreviewParams;
+	public final fun getTypes ()Ljava/util/List;
+}
+
+public final class uk/gov/android/ui/theme/m3/GdsTheme {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/theme/m3/GdsTheme;
+	public final fun getColorScheme (Landroidx/compose/runtime/Composer;I)Luk/gov/android/ui/theme/m3/CustomColorsScheme;
+	public final fun getColorSchemeM3 (Landroidx/compose/runtime/Composer;I)Landroidx/compose/material3/ColorScheme;
+}
+
+public final class uk/gov/android/ui/theme/m3/GdsThemeDefaults {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/theme/m3/GdsThemeDefaults;
+	public final fun colorScheme (Landroidx/compose/runtime/Composer;I)Landroidx/compose/material3/ColorScheme;
+	public final fun extendedColorScheme-ea7qHss (JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJLandroidx/compose/runtime/Composer;IIIIIII)Luk/gov/android/ui/theme/m3/CustomColorsScheme;
+}
+
+public final class uk/gov/android/ui/theme/m3/GdsTypography {
+	public static final field $stable I
+	public fun <init> (Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;)V
+	public final fun component1 ()Landroidx/compose/ui/text/TextStyle;
+	public final fun component10 ()Landroidx/compose/ui/text/TextStyle;
+	public final fun component11 ()Landroidx/compose/ui/text/TextStyle;
+	public final fun component2 ()Landroidx/compose/ui/text/TextStyle;
+	public final fun component3 ()Landroidx/compose/ui/text/TextStyle;
+	public final fun component4 ()Landroidx/compose/ui/text/TextStyle;
+	public final fun component5 ()Landroidx/compose/ui/text/TextStyle;
+	public final fun component6 ()Landroidx/compose/ui/text/TextStyle;
+	public final fun component7 ()Landroidx/compose/ui/text/TextStyle;
+	public final fun component8 ()Landroidx/compose/ui/text/TextStyle;
+	public final fun component9 ()Landroidx/compose/ui/text/TextStyle;
+	public final fun copy (Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;)Luk/gov/android/ui/theme/m3/GdsTypography;
+	public static synthetic fun copy$default (Luk/gov/android/ui/theme/m3/GdsTypography;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/text/TextStyle;ILjava/lang/Object;)Luk/gov/android/ui/theme/m3/GdsTypography;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBodyLargeBold ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getBodyLargeMono ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getBodyMediumBold ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getBodySmallBold ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getDisplaySmallReg ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getHeadlineLargeReg ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getHeadlineMediumReg ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getHeadlineSmallMono ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getHeadlineSmallReg ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getLabelMediumBold ()Landroidx/compose/ui/text/TextStyle;
+	public final fun getLabelSmallBold ()Landroidx/compose/ui/text/TextStyle;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/theme/m3/Icons {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/theme/m3/Icons;
+	public final fun getDefault ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getDestructive ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getError ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getSpinner ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getSuccess ()Luk/gov/android/ui/theme/m3/ColorPair;
+}
+
+public final class uk/gov/android/ui/theme/m3/Links {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/theme/m3/Links;
+	public final fun getDefault ()Luk/gov/android/ui/theme/m3/ColorPair;
+}
+
+public final class uk/gov/android/ui/theme/m3/Menu {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/theme/m3/Menu;
+	public final fun getMenuItem ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getMenuItemHighlighted ()Luk/gov/android/ui/theme/m3/ColorPair;
+}
+
+public final class uk/gov/android/ui/theme/m3/NavigationElements {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/theme/m3/NavigationElements;
+	public final fun getNavigationBarIconAndLabel ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getNavigationBarSelectedState ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getTopBarIcon ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getTopBarTitle ()Luk/gov/android/ui/theme/m3/ColorPair;
+}
+
+public final class uk/gov/android/ui/theme/m3/Radios {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/theme/m3/Radios;
+	public final fun getSelectedRadioButton ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getUnselectedRadioButton ()Luk/gov/android/ui/theme/m3/ColorPair;
+}
+
+public final class uk/gov/android/ui/theme/m3/ShapesKt {
+	public static final fun getShapes ()Landroidx/compose/material3/Shapes;
+}
+
+public final class uk/gov/android/ui/theme/m3/Switch {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/theme/m3/Switch;
+	public final fun getSelectedBackground ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getSelectedHandle ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getUnselectedBackground ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getUnselectedBorderAndHandle ()Luk/gov/android/ui/theme/m3/ColorPair;
+}
+
+public final class uk/gov/android/ui/theme/m3/Text {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/theme/m3/Text;
+	public final fun getPrimary ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getQrScanner ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getSecondary ()Luk/gov/android/ui/theme/m3/ColorPair;
+	public final fun getStatusOverlay ()Luk/gov/android/ui/theme/m3/ColorPair;
+}
+
+public final class uk/gov/android/ui/theme/m3/ThemeKt {
+	public static final fun GdsTheme (Landroidx/compose/material3/ColorScheme;Luk/gov/android/ui/theme/m3/CustomColorsScheme;Landroidx/compose/material3/Shapes;Landroidx/compose/material3/Typography;ZLkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final synthetic fun GdsTheme (ZLandroidx/compose/material3/Shapes;Landroidx/compose/material3/Typography;ZLkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun getGdsLocalColorScheme ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class uk/gov/android/ui/theme/m3/TypographyKt {
+	public static final fun getExtraTypography ()Luk/gov/android/ui/theme/m3/GdsTypography;
+	public static final fun getTypography ()Landroidx/compose/material3/Typography;
+}
+
+public final class uk/gov/android/ui/theme/m3/TypographyPreviewParams {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/theme/m3/TypographyPreviewParams;
+	public final fun getTypes ()Ljava/util/List;
+}
+
+public abstract interface annotation class uk/gov/android/ui/theme/meta/ContentPreviews : java/lang/annotation/Annotation {
+}
+
+public abstract interface annotation class uk/gov/android/ui/theme/meta/ExcludeFromJacocoGeneratedReport : java/lang/annotation/Annotation {
+}
+
+public abstract interface annotation class uk/gov/android/ui/theme/meta/ScreenPreview : java/lang/annotation/Annotation {
+}
+
+public abstract interface annotation class uk/gov/android/ui/theme/meta/ScreenPreviews : java/lang/annotation/Annotation {
+}
+
+public final class uk/gov/android/ui/theme/preview/DefaultPreviewKt {
+	public static final fun DefaultPreview (Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class uk/gov/android/ui/theme/swatch/ComposableSingletons$SwatchKt {
+	public static final field INSTANCE Luk/gov/android/ui/theme/swatch/ComposableSingletons$SwatchKt;
+	public fun <init> ()V
+	public final fun getLambda$-833950003$theme ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class uk/gov/android/ui/theme/swatch/SwatchColor {
+	public static final field $stable I
+	public synthetic fun <init> (JLjava/lang/String;JILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (JLjava/lang/String;JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-0d7_KjU ()J
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3-0d7_KjU ()J
+	public final fun copy-1VYSb5o (JLjava/lang/String;J)Luk/gov/android/ui/theme/swatch/SwatchColor;
+	public static synthetic fun copy-1VYSb5o$default (Luk/gov/android/ui/theme/swatch/SwatchColor;JLjava/lang/String;JILjava/lang/Object;)Luk/gov/android/ui/theme/swatch/SwatchColor;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBackgroundColor-0d7_KjU ()J
+	public final fun getColor-0d7_KjU ()J
+	public final fun getLabel ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/theme/swatch/SwatchKt {
+	public static final fun Swatch (Landroidx/compose/ui/Modifier;Luk/gov/android/ui/theme/swatch/SwatchColor;Landroidx/compose/runtime/Composer;II)V
+}
+
+public abstract interface annotation class uk/gov/android/ui/theme/util/UnstableDesignSystemAPI : java/lang/annotation/Annotation {
+}
+

@@ -1,0 +1,325 @@
+public final class uk/gov/android/ui/componentsv2/camera/CameraContentKt {
+	public static final fun CameraContent (Landroidx/camera/core/SurfaceRequest;Landroidx/camera/core/Preview;Landroidx/compose/ui/Modifier;Landroidx/camera/core/ImageAnalysis;Landroidx/camera/core/ImageCapture;Landroidx/camera/core/CameraSelector;Lkotlinx/coroutines/CoroutineScope;Lkotlinx/coroutines/CoroutineDispatcher;Landroidx/lifecycle/LifecycleOwner;Landroidx/camera/viewfinder/compose/MutableCoordinateTransformer;Landroidx/compose/ui/Alignment;Landroidx/compose/ui/layout/ContentScale;Luk/gov/android/ui/componentsv2/camera/state/camera/CameraHolder$Updater;Landroidx/compose/runtime/Composer;III)V
+	public static final fun CameraContent (Landroidx/camera/core/SurfaceRequest;Landroidx/compose/ui/Modifier;Landroidx/camera/viewfinder/compose/MutableCoordinateTransformer;Landroidx/compose/ui/Alignment;Landroidx/compose/ui/layout/ContentScale;Landroidx/compose/runtime/Composer;II)V
+	public static final fun CameraContentWithViewModel (Luk/gov/android/ui/componentsv2/camera/CameraContentViewModel;Landroidx/compose/ui/Modifier;Landroidx/camera/core/CameraSelector;Lkotlinx/coroutines/CoroutineScope;Lkotlinx/coroutines/CoroutineDispatcher;Landroidx/lifecycle/LifecycleOwner;Landroidx/camera/viewfinder/compose/MutableCoordinateTransformer;Landroidx/compose/ui/Alignment;Landroidx/compose/ui/layout/ContentScale;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/CameraContentViewModel : androidx/lifecycle/ViewModel, uk/gov/android/ui/componentsv2/camera/state/CameraContentState$Complete {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Luk/gov/android/ui/componentsv2/camera/state/CameraContentState$Complete;)V
+	public synthetic fun <init> (Luk/gov/android/ui/componentsv2/camera/state/CameraContentState$Complete;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun addAll (Ljava/util/List;)V
+	public final fun addAll ([Landroidx/camera/core/UseCase;)V
+	public fun getCamera ()Lkotlinx/coroutines/flow/StateFlow;
+	public fun getCurrentCamera ()Landroidx/camera/core/Camera;
+	public fun getImageAnalysis ()Lkotlinx/coroutines/flow/StateFlow;
+	public fun getImageCapture ()Lkotlinx/coroutines/flow/StateFlow;
+	public fun getPreview ()Lkotlinx/coroutines/flow/StateFlow;
+	public fun getSurfaceRequest ()Lkotlinx/coroutines/flow/StateFlow;
+	public fun onSurfaceRequested (Landroidx/camera/core/SurfaceRequest;)V
+	public final fun resetState ()V
+	public fun update (Landroidx/camera/core/Camera;)V
+	public fun update (Landroidx/camera/core/ImageAnalysis;)V
+	public fun update (Landroidx/camera/core/ImageCapture;)V
+	public fun update (Landroidx/camera/core/Preview;)V
+	public fun update (Landroidx/camera/core/SurfaceRequest;)V
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/CameraUseCaseProviders {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/componentsv2/camera/CameraUseCaseProviders;
+	public static final fun imageAnalysis (Landroidx/camera/core/ImageAnalysis$Analyzer;ILjava/util/concurrent/Executor;I)Landroidx/camera/core/ImageAnalysis;
+	public static synthetic fun imageAnalysis$default (Landroidx/camera/core/ImageAnalysis$Analyzer;ILjava/util/concurrent/Executor;IILjava/lang/Object;)Landroidx/camera/core/ImageAnalysis;
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/ImageProxyConverter {
+	public static final field Companion Luk/gov/android/ui/componentsv2/camera/ImageProxyConverter$Companion;
+	public abstract fun convert (Landroidx/camera/core/ImageProxy;)Lcom/google/mlkit/vision/common/InputImage;
+	public static fun simple ()Luk/gov/android/ui/componentsv2/camera/ImageProxyConverter;
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/ImageProxyConverter$Companion {
+	public final fun simple ()Luk/gov/android/ui/componentsv2/camera/ImageProxyConverter;
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/qr/BarcodeImageAnalyzer : androidx/camera/core/ImageAnalysis$Analyzer, uk/gov/android/ui/componentsv2/camera/ImageProxyConverter, uk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Callback {
+	public static final field $stable I
+	public fun <init> (Lcom/google/mlkit/vision/barcode/BarcodeScannerOptions;Luk/gov/android/ui/componentsv2/camera/ImageProxyConverter;Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Callback;)V
+	public synthetic fun <init> (Lcom/google/mlkit/vision/barcode/BarcodeScannerOptions;Luk/gov/android/ui/componentsv2/camera/ImageProxyConverter;Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Callback;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun analyze (Landroidx/camera/core/ImageProxy;)V
+	public fun convert (Landroidx/camera/core/ImageProxy;)Lcom/google/mlkit/vision/common/InputImage;
+	public fun onResult (Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult;Lkotlin/jvm/functions/Function0;)V
+}
+
+public abstract class uk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult {
+	public static final field $stable I
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Callback {
+	public abstract fun onResult (Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult;Lkotlin/jvm/functions/Function0;)V
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$EmptyScan : uk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$EmptyScan;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Failure : uk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/Throwable;)V
+	public final fun component1 ()Ljava/lang/Throwable;
+	public final fun copy (Ljava/lang/Throwable;)Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Failure;
+	public static synthetic fun copy$default (Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Failure;Ljava/lang/Throwable;ILjava/lang/Object;)Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Failure;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getMessage ()Ljava/lang/String;
+	public final fun getThrowable ()Ljava/lang/Throwable;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Single : uk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult {
+	public static final field $stable I
+	public fun <init> (Lcom/google/mlkit/vision/barcode/common/Barcode;)V
+	public final fun component1 ()Lcom/google/mlkit/vision/barcode/common/Barcode;
+	public final fun copy (Lcom/google/mlkit/vision/barcode/common/Barcode;)Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Single;
+	public static synthetic fun copy$default (Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Single;Lcom/google/mlkit/vision/barcode/common/Barcode;ILjava/lang/Object;)Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Single;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBarcode ()Lcom/google/mlkit/vision/barcode/common/Barcode;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Success : uk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult, java/lang/Iterable, kotlin/jvm/internal/markers/KMappedMarker {
+	public static final field $stable I
+	public fun <init> (Ljava/util/List;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;)Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Success;
+	public static synthetic fun copy$default (Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Success;Ljava/util/List;ILjava/lang/Object;)Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Success;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun filterByType (I)Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Success;
+	public final fun filterByUrl (Lkotlin/jvm/functions/Function1;)Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Success;
+	public final fun filterToSuccess (Lkotlin/jvm/functions/Function1;)Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Success;
+	public final fun firstBarcodeOrEmpty (Lkotlin/jvm/functions/Function1;)Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult;
+	public final fun firstUrlOrEmpty (Lkotlin/jvm/functions/Function1;)Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult;
+	public final fun getBarcodes ()Ljava/util/List;
+	public final fun getSize ()I
+	public fun hashCode ()I
+	public final fun isEmpty ()Z
+	public fun iterator ()Ljava/util/Iterator;
+	public final fun mapToUrlStrings ()Ljava/util/List;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/qr/BarcodeUseCaseProviders {
+	public static final field $stable I
+	public static final field INSTANCE Luk/gov/android/ui/componentsv2/camera/qr/BarcodeUseCaseProviders;
+	public static final field MAX_ZOOM_RATIO F
+	public static final fun barcodeAnalysis (Landroid/content/Context;ILuk/gov/android/ui/componentsv2/camera/ImageProxyConverter;Lcom/google/mlkit/vision/barcode/BarcodeScannerOptions;Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Callback;)Landroidx/camera/core/ImageAnalysis;
+	public static synthetic fun barcodeAnalysis$default (Landroid/content/Context;ILuk/gov/android/ui/componentsv2/camera/ImageProxyConverter;Lcom/google/mlkit/vision/barcode/BarcodeScannerOptions;Luk/gov/android/ui/componentsv2/camera/qr/BarcodeScanResult$Callback;ILjava/lang/Object;)Landroidx/camera/core/ImageAnalysis;
+	public final fun provideMaxZoomRatio (Landroidx/camera/core/Camera;)F
+	public static final fun provideQrScanningOptions (Lcom/google/mlkit/vision/barcode/ZoomSuggestionOptions;)Lcom/google/mlkit/vision/barcode/BarcodeScannerOptions;
+	public static final fun provideZoomOptions (Lkotlin/jvm/functions/Function0;)Lcom/google/mlkit/vision/barcode/ZoomSuggestionOptions;
+	public static synthetic fun provideZoomOptions$default (Lkotlin/jvm/functions/Function0;ILjava/lang/Object;)Lcom/google/mlkit/vision/barcode/ZoomSuggestionOptions;
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/qr/CentrallyCroppedImageProxyConverter : uk/gov/android/ui/componentsv2/camera/ImageProxyConverter {
+	public static final field $stable I
+	public static final field Companion Luk/gov/android/ui/componentsv2/camera/qr/CentrallyCroppedImageProxyConverter$Companion;
+	public static final field IMAGE_WIDTH_CROP_MULTIPLIER F
+	public static final field NV21_CROP_RECT_MULTIPLIER D
+	public static final field SINGLE_PIXEL_STRIDE I
+	public static final field YUV_BYTE_ARRAY_MULTIPLIER I
+	public static final field YUV_SIZING_SPLIT I
+	public fun <init> ()V
+	public fun <init> (IFF)V
+	public synthetic fun <init> (IFFILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun convert (Landroidx/camera/core/ImageProxy;)Lcom/google/mlkit/vision/common/InputImage;
+	public final fun toCentralScanningArea (Landroid/media/Image;FF)Lkotlin/Pair;
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/qr/CentrallyCroppedImageProxyConverter$Companion {
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/CameraContentState {
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/CameraContentState$Complete : uk/gov/android/ui/componentsv2/camera/state/CameraContentState$States, uk/gov/android/ui/componentsv2/camera/state/CameraContentState$Updaters, uk/gov/android/ui/componentsv2/camera/state/analyzer/ImageAnalyzer$Complete, uk/gov/android/ui/componentsv2/camera/state/camera/CameraHolder$Complete, uk/gov/android/ui/componentsv2/camera/state/capture/ImageCapturer$Complete, uk/gov/android/ui/componentsv2/camera/state/preview/ImagePreviewer$Complete, uk/gov/android/ui/componentsv2/camera/state/surfacerequest/SurfaceRequester$Complete {
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/state/CameraContentState$Complete$DefaultImpls {
+	public static fun getCurrentCamera (Luk/gov/android/ui/componentsv2/camera/state/CameraContentState$Complete;)Landroidx/camera/core/Camera;
+	public static fun onSurfaceRequested (Luk/gov/android/ui/componentsv2/camera/state/CameraContentState$Complete;Landroidx/camera/core/SurfaceRequest;)V
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/CameraContentState$States : uk/gov/android/ui/componentsv2/camera/state/analyzer/ImageAnalyzer$State, uk/gov/android/ui/componentsv2/camera/state/camera/CameraHolder$State, uk/gov/android/ui/componentsv2/camera/state/capture/ImageCapturer$State, uk/gov/android/ui/componentsv2/camera/state/preview/ImagePreviewer$State, uk/gov/android/ui/componentsv2/camera/state/surfacerequest/SurfaceRequester$State {
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/state/CameraContentState$States$DefaultImpls {
+	public static fun getCurrentCamera (Luk/gov/android/ui/componentsv2/camera/state/CameraContentState$States;)Landroidx/camera/core/Camera;
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/CameraContentState$Updaters : uk/gov/android/ui/componentsv2/camera/state/analyzer/ImageAnalyzer$Updater, uk/gov/android/ui/componentsv2/camera/state/camera/CameraHolder$Updater, uk/gov/android/ui/componentsv2/camera/state/capture/ImageCapturer$Updater, uk/gov/android/ui/componentsv2/camera/state/preview/ImagePreviewer$Updater, uk/gov/android/ui/componentsv2/camera/state/surfacerequest/SurfaceRequester$Updater {
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/state/CameraContentState$Updaters$DefaultImpls {
+	public static fun onSurfaceRequested (Luk/gov/android/ui/componentsv2/camera/state/CameraContentState$Updaters;Landroidx/camera/core/SurfaceRequest;)V
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/state/CompleteCameraContentState : uk/gov/android/ui/componentsv2/camera/state/CameraContentState$Complete, uk/gov/android/ui/componentsv2/camera/state/analyzer/ImageAnalyzer$Complete, uk/gov/android/ui/componentsv2/camera/state/camera/CameraHolder$Complete, uk/gov/android/ui/componentsv2/camera/state/capture/ImageCapturer$Complete, uk/gov/android/ui/componentsv2/camera/state/preview/ImagePreviewer$Complete, uk/gov/android/ui/componentsv2/camera/state/surfacerequest/SurfaceRequester$Complete {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Luk/gov/android/ui/componentsv2/camera/state/camera/CameraHolder$Complete;Luk/gov/android/ui/componentsv2/camera/state/analyzer/ImageAnalyzer$Complete;Luk/gov/android/ui/componentsv2/camera/state/capture/ImageCapturer$Complete;Luk/gov/android/ui/componentsv2/camera/state/preview/ImagePreviewer$Complete;Luk/gov/android/ui/componentsv2/camera/state/surfacerequest/SurfaceRequester$Complete;)V
+	public synthetic fun <init> (Luk/gov/android/ui/componentsv2/camera/state/camera/CameraHolder$Complete;Luk/gov/android/ui/componentsv2/camera/state/analyzer/ImageAnalyzer$Complete;Luk/gov/android/ui/componentsv2/camera/state/capture/ImageCapturer$Complete;Luk/gov/android/ui/componentsv2/camera/state/preview/ImagePreviewer$Complete;Luk/gov/android/ui/componentsv2/camera/state/surfacerequest/SurfaceRequester$Complete;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun getCamera ()Lkotlinx/coroutines/flow/StateFlow;
+	public fun getCurrentCamera ()Landroidx/camera/core/Camera;
+	public fun getImageAnalysis ()Lkotlinx/coroutines/flow/StateFlow;
+	public fun getImageCapture ()Lkotlinx/coroutines/flow/StateFlow;
+	public fun getPreview ()Lkotlinx/coroutines/flow/StateFlow;
+	public fun getSurfaceRequest ()Lkotlinx/coroutines/flow/StateFlow;
+	public fun onSurfaceRequested (Landroidx/camera/core/SurfaceRequest;)V
+	public fun update (Landroidx/camera/core/Camera;)V
+	public fun update (Landroidx/camera/core/ImageAnalysis;)V
+	public fun update (Landroidx/camera/core/ImageCapture;)V
+	public fun update (Landroidx/camera/core/Preview;)V
+	public fun update (Landroidx/camera/core/SurfaceRequest;)V
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/analyzer/ImageAnalyzer {
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/analyzer/ImageAnalyzer$Complete : uk/gov/android/ui/componentsv2/camera/state/analyzer/ImageAnalyzer$State, uk/gov/android/ui/componentsv2/camera/state/analyzer/ImageAnalyzer$Updater {
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/analyzer/ImageAnalyzer$State {
+	public abstract fun getImageAnalysis ()Lkotlinx/coroutines/flow/StateFlow;
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/analyzer/ImageAnalyzer$Updater {
+	public abstract fun update (Landroidx/camera/core/ImageAnalysis;)V
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/state/analyzer/MutableImageAnalyzer : uk/gov/android/ui/componentsv2/camera/state/analyzer/ImageAnalyzer$Complete {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Lkotlinx/coroutines/flow/MutableStateFlow;)V
+	public synthetic fun <init> (Lkotlinx/coroutines/flow/MutableStateFlow;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun getImageAnalysis ()Lkotlinx/coroutines/flow/StateFlow;
+	public fun update (Landroidx/camera/core/ImageAnalysis;)V
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/camera/CameraHolder {
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/camera/CameraHolder$Complete : uk/gov/android/ui/componentsv2/camera/state/camera/CameraHolder$State, uk/gov/android/ui/componentsv2/camera/state/camera/CameraHolder$Updater {
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/state/camera/CameraHolder$Complete$DefaultImpls {
+	public static fun getCurrentCamera (Luk/gov/android/ui/componentsv2/camera/state/camera/CameraHolder$Complete;)Landroidx/camera/core/Camera;
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/camera/CameraHolder$State {
+	public abstract fun getCamera ()Lkotlinx/coroutines/flow/StateFlow;
+	public fun getCurrentCamera ()Landroidx/camera/core/Camera;
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/state/camera/CameraHolder$State$DefaultImpls {
+	public static fun getCurrentCamera (Luk/gov/android/ui/componentsv2/camera/state/camera/CameraHolder$State;)Landroidx/camera/core/Camera;
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/camera/CameraHolder$Updater {
+	public abstract fun update (Landroidx/camera/core/Camera;)V
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/state/camera/MutableCameraHolder : uk/gov/android/ui/componentsv2/camera/state/camera/CameraHolder$Complete {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Lkotlinx/coroutines/flow/MutableStateFlow;)V
+	public synthetic fun <init> (Lkotlinx/coroutines/flow/MutableStateFlow;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun getCamera ()Lkotlinx/coroutines/flow/StateFlow;
+	public fun getCurrentCamera ()Landroidx/camera/core/Camera;
+	public fun update (Landroidx/camera/core/Camera;)V
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/capture/ImageCapturer {
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/capture/ImageCapturer$Complete : uk/gov/android/ui/componentsv2/camera/state/capture/ImageCapturer$State, uk/gov/android/ui/componentsv2/camera/state/capture/ImageCapturer$Updater {
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/capture/ImageCapturer$State {
+	public abstract fun getImageCapture ()Lkotlinx/coroutines/flow/StateFlow;
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/capture/ImageCapturer$Updater {
+	public abstract fun update (Landroidx/camera/core/ImageCapture;)V
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/state/capture/MutableImageCapturer : uk/gov/android/ui/componentsv2/camera/state/capture/ImageCapturer$Complete {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Lkotlinx/coroutines/flow/MutableStateFlow;)V
+	public synthetic fun <init> (Lkotlinx/coroutines/flow/MutableStateFlow;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun getImageCapture ()Lkotlinx/coroutines/flow/StateFlow;
+	public fun update (Landroidx/camera/core/ImageCapture;)V
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/preview/ImagePreviewer {
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/preview/ImagePreviewer$Complete : uk/gov/android/ui/componentsv2/camera/state/preview/ImagePreviewer$State, uk/gov/android/ui/componentsv2/camera/state/preview/ImagePreviewer$Updater {
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/preview/ImagePreviewer$State {
+	public abstract fun getPreview ()Lkotlinx/coroutines/flow/StateFlow;
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/preview/ImagePreviewer$Updater {
+	public abstract fun update (Landroidx/camera/core/Preview;)V
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/state/preview/MutableImagePreviewer : uk/gov/android/ui/componentsv2/camera/state/preview/ImagePreviewer$Complete {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Lkotlinx/coroutines/flow/MutableStateFlow;)V
+	public synthetic fun <init> (Lkotlinx/coroutines/flow/MutableStateFlow;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun getPreview ()Lkotlinx/coroutines/flow/StateFlow;
+	public fun update (Landroidx/camera/core/Preview;)V
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/state/surfacerequest/MutableSurfaceRequester : uk/gov/android/ui/componentsv2/camera/state/surfacerequest/SurfaceRequester$Complete {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Lkotlinx/coroutines/flow/MutableStateFlow;)V
+	public synthetic fun <init> (Lkotlinx/coroutines/flow/MutableStateFlow;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun getSurfaceRequest ()Lkotlinx/coroutines/flow/StateFlow;
+	public fun onSurfaceRequested (Landroidx/camera/core/SurfaceRequest;)V
+	public fun update (Landroidx/camera/core/SurfaceRequest;)V
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/surfacerequest/SurfaceRequester {
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/surfacerequest/SurfaceRequester$Complete : uk/gov/android/ui/componentsv2/camera/state/surfacerequest/SurfaceRequester$State, uk/gov/android/ui/componentsv2/camera/state/surfacerequest/SurfaceRequester$Updater {
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/state/surfacerequest/SurfaceRequester$Complete$DefaultImpls {
+	public static fun onSurfaceRequested (Luk/gov/android/ui/componentsv2/camera/state/surfacerequest/SurfaceRequester$Complete;Landroidx/camera/core/SurfaceRequest;)V
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/surfacerequest/SurfaceRequester$State {
+	public abstract fun getSurfaceRequest ()Lkotlinx/coroutines/flow/StateFlow;
+}
+
+public abstract interface class uk/gov/android/ui/componentsv2/camera/state/surfacerequest/SurfaceRequester$Updater : androidx/camera/core/Preview$SurfaceProvider {
+	public fun onSurfaceRequested (Landroidx/camera/core/SurfaceRequest;)V
+	public abstract fun update (Landroidx/camera/core/SurfaceRequest;)V
+}
+
+public final class uk/gov/android/ui/componentsv2/camera/state/surfacerequest/SurfaceRequester$Updater$DefaultImpls {
+	public static fun onSurfaceRequested (Luk/gov/android/ui/componentsv2/camera/state/surfacerequest/SurfaceRequester$Updater;Landroidx/camera/core/SurfaceRequest;)V
+}
+
