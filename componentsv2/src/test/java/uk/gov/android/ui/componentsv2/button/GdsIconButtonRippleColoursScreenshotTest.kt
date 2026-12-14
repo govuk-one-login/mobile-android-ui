@@ -6,6 +6,7 @@ import com.android.resources.NightMode
 import org.junit.runner.RunWith
 import org.junit.runners.Parameterized
 import uk.gov.android.ui.componentsv2.BaseScreenshotTest
+import uk.gov.android.ui.theme.displayText
 import uk.gov.android.ui.theme.swatch.Swatch
 import uk.gov.android.ui.theme.swatch.SwatchColor
 
@@ -14,16 +15,12 @@ internal class GdsIconButtonRippleColoursScreenshotTest(private val param: Param
     BaseScreenshotTest(param.nightMode) {
     override val generateComposeLayout: @Composable () -> Unit = {
         Column {
-            val lightDarkText = when (param.nightMode) {
-                NightMode.NOTNIGHT -> "light"
-                NightMode.NIGHT -> "dark"
-            }
             Swatch(
                 data = SwatchColor(
                     backgroundColor = getIconButtonRippleColor(
                         isInFocus = false,
                     ),
-                    label = "Icon button ripple / $lightDarkText",
+                    label = "Icon button ripple / ${param.nightMode.displayText()}",
                 ),
             )
 
@@ -32,7 +29,7 @@ internal class GdsIconButtonRippleColoursScreenshotTest(private val param: Param
                     backgroundColor = getIconButtonRippleColor(
                         isInFocus = true,
                     ),
-                    label = "Icon button ripple / $lightDarkText / in focus",
+                    label = "Icon button ripple / ${param.nightMode.displayText()} / In focus",
                 ),
             )
         }
@@ -46,7 +43,7 @@ internal class GdsIconButtonRippleColoursScreenshotTest(private val param: Param
         }
 
         internal data class Param(val nightMode: NightMode) {
-            override fun toString(): String = nightMode.shortDisplayValue
+            override fun toString(): String = nightMode.displayText()
         }
     }
 }

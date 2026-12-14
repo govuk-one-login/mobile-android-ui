@@ -23,7 +23,7 @@ dependencies {
     implementation(libs.androidx.constraintlayout)
     implementation(libs.core.ktx)
     implementation(libs.kotlinx.collections.immutable)
-    implementation(project(":theme"))
+    implementation(projects.theme)
 
     androidTestImplementation(projects.accessibilityTesting)
     androidTestImplementation(libs.androidx.test.rules)
@@ -36,6 +36,7 @@ dependencies {
     testFixturesImplementation(libs.androidx.ui.test.junit4.android)
 
     testImplementation(libs.androidx.test.rules)
+    testImplementation(testFixtures(projects.theme))
 }
 
 mavenPublishingConfig {
